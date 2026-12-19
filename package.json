@@ -1,0 +1,27 @@
+{
+  "name": "a-world-in-questions-simlab",
+  "private": true,
+  "type": "module",
+  "description": "A World in Questions sim lab: deterministic simulation engine, Remotion shots, interactive pages",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"engine/test/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "studio": "remotion studio studio/src/index.ts",
+    "web:build": "node scripts/build-web.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.0",
+    "@fontsource/inter": "^5.2.0",
+    "@remotion/cli": "4.0.543",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.543"
+  },
+  "devDependencies": {
+    "@types/node": "~22.20.0",
+    "@types/react": "~19.2.0",
+    "esbuild": "~0.25.12",
+    "typescript": "~5.9.3"
+  }
+}

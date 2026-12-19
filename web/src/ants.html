@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Run the ant colony yourself · A World in Questions</title>
+<meta name="description" content="Four rules, no leader. Run the same ant-colony simulation as the video: move the food, draw walls, switch off forgetting, and rerun the 1989 double-bridge experiment a hundred times.">
+<meta name="theme-color" content="#12161D">
+<style>
+  :root {
+    --bg: #12161D; --raise: #1A1F28; --raise2: #212734; --line: #2A3140; --ink: #EDE8DF; --muted: #8A93A3;
+    --trail: #3FC1C9; --food: #F5B841; --accent: #FF5E7E;
+    --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--sans); -webkit-text-size-adjust: 100%; }
+  main { max-width: 1200px; margin: 0 auto; padding: 28px 20px 64px; }
+  [hidden] { display: none !important; }
+
+  /* Header */
+  .kicker { margin: 0; color: var(--muted); font: 600 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+  h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.1; margin: 12px 0 10px; font-weight: 800; letter-spacing: -0.02em; }
+  .lede { color: var(--muted); margin: 0 0 22px; max-width: 64ch; font-size: 17px; }
+  .lede b { color: var(--ink); font-weight: 600; }
+
+  /* Experiment switcher */
+  .tabs { display: flex; gap: 8px; margin-bottom: 14px; overflow-x: auto; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs button { flex: none; display: flex; align-items: center; gap: 8px; background: var(--raise); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px 8px 8px; font: 600 14px var(--sans); cursor: pointer; white-space: nowrap; }
+  .tabs .num { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--raise2); font: 600 12px var(--mono); color: var(--muted); }
+  .tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .tabs button[aria-selected="true"] .num { background: var(--bg); color: var(--ink); }
+
+  /* Canvas */
+  .stage { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--bg); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+  canvas#cv { width: 100%; height: 100%; display: block; }
+  .chip { position: absolute; top: 10px; display: flex; align-items: center; gap: 8px; padding: 5px 11px; border-radius: 9px; background: rgba(18,22,29,.94); border: 1px solid var(--line); font: 600 14px/1.2 var(--mono); color: var(--ink); pointer-events: none; white-space: nowrap; }
+  .chip svg { width: 18px; height: 14px; flex: none; }
+  .chip .clock { color: var(--muted); }
+  #speedchip { left: 10px; }
+  .badge { right: 10px; color: var(--trail); border-color: rgba(63,193,201,.35); letter-spacing: .06em; }
+  .badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+  .toast { position: absolute; left: 50%; bottom: 14px; transform: translate(-50%, 8px); opacity: 0; transition: opacity .25s, transform .25s; padding: 8px 14px; border-radius: 10px; background: rgba(18,22,29,.9); border: 1px solid var(--line); font: 600 14px/1.3 var(--sans); white-space: nowrap; pointer-events: none; }
+  .toast.on { opacity: 1; transform: translate(-50%, 0); }
+  .toast b { color: var(--trail); }
+  .stage.tool-wall, .stage.tool-erase { cursor: crosshair; }
+  .stage.grab { cursor: grab; } .stage.grabbing { cursor: grabbing; }
+
+  /* Below the canvas: numbers + playback controls */
+  .under { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: space-between; margin-top: 10px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; font: 14px/1.4 var(--mono); color: var(--muted); }
+  .stats b { color: var(--ink); font-weight: 600; }
+  .stats .food { color: var(--food); }
+  #spark { width: 96px; height: 22px; vertical-align: middle; }
+  .transport { display: flex; gap: 8px; align-items: center; }
+  button { font: 600 14px var(--sans); }
+  .btn { background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 9px; padding: 8px 14px; cursor: pointer; min-height: 38px; }
+  .btn:hover { border-color: var(--muted); }
+  .btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); min-width: 78px; }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+  .seg button { background: transparent; color: var(--muted); border: 0; border-left: 1px solid var(--line); padding: 8px 11px; cursor: pointer; min-height: 38px; font-family: var(--mono); }
+  .seg button:first-child { border-left: 0; }
+  .seg button[aria-pressed="true"] { background: var(--raise2); color: var(--ink); }
+  .seg.tools { display: flex; } .seg.tools button { flex: 1; font-family: var(--sans); }
+
+  /* Two columns */
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; margin-top: 22px; align-items: start; }
+  @media (max-width: 880px) { .grid { grid-template-columns: 1fr; gap: 8px; } .panel { order: -1; } }
+  .panel { background: var(--raise); border: 1px solid var(--line); border-radius: 14px; padding: 18px; position: sticky; top: 16px; }
+  @media (max-width: 880px) { .panel { position: static; } }
+  .panel h3 { margin: 0 0 10px; font: 600 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .panel h3:not(:first-child) { margin-top: 22px; }
+  label.slider { display: block; margin: 12px 0 16px; font-size: 14px; }
+  label.slider span { display: flex; justify-content: space-between; gap: 8px; }
+  label.slider output { font-family: var(--mono); color: var(--trail); white-space: nowrap; }
+  input[type=range] { width: 100%; accent-color: var(--trail); margin: 8px 0 0; height: 24px; }
+  .hint { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  .hint code { color: var(--ink); }
+
+  /* Rule cards */
+  h2 { font-size: 20px; margin: 30px 0 10px; letter-spacing: -0.01em; }
+  .explain > div > h2:first-child { margin-top: 6px; }
+  .rules { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .rule { display: flex; gap: 14px; align-items: flex-start; justify-content: space-between; background: var(--raise); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .rule .tag { font: 600 11px/1 var(--mono); letter-spacing: .1em; color: var(--muted); text-transform: uppercase; display: block; margin-bottom: 4px; }
+  .rule b { font-size: 16px; }
+  .rule p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+  .rule.off > div { opacity: .5; }
+  .always { flex: none; font: 600 11px/1 var(--mono); color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 6px 9px; margin-top: 2px; }
+  .switch { flex: none; position: relative; width: 46px; height: 28px; margin-top: 2px; cursor: pointer; }
+  .switch input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+  .switch span { position: absolute; inset: 0; border-radius: 999px; background: var(--line); transition: background .2s; pointer-events: none; }
+  .switch span::after { content: ""; position: absolute; left: 3px; top: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); transition: transform .2s; }
+  .switch input:checked + span { background: var(--trail); }
+  .switch input:checked + span::after { transform: translateX(18px); }
+  .switch input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 2px; }
+  ol.try { padding-left: 22px; margin: 6px 0; }
+  ol.try li { margin: 8px 0; color: var(--muted); }
+  ol.try li b { color: var(--ink); }
+  .explain p { color: var(--muted); margin: 8px 0; }
+  .explain p b { color: var(--ink); font-weight: 600; }
+  code { font-family: var(--mono); font-size: .92em; }
+
+  /* Results: your run vs our 1000 runs vs the real experiment */
+  .hist { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; align-items: end; height: 120px; margin: 14px 0 4px; }
+  .hist .col { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+  .hist .bar { width: 100%; border-radius: 5px 5px 0 0; background: var(--muted); opacity: .55; transition: height .3s; min-height: 2px; }
+  .hist .col.lo .bar { background: var(--accent); opacity: 1; }
+  .hist .col.hi .bar { background: var(--trail); opacity: 1; }
+  .hist .ref { position: absolute; left: -2px; right: -2px; height: 0; border-top: 2px dashed var(--ink); opacity: .7; }
+  .hist .n { font: 600 12px var(--mono); color: var(--ink); margin-bottom: 3px; }
+  .hist-x { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; font: 11px var(--mono); color: var(--muted); text-align: center; }
+  .hist-cap { font-size: 12px; color: var(--muted); margin: 6px 0 0; text-align: center; }
+  .refs { display: grid; gap: 8px; margin-top: 14px; }
+  .ref-row { display: flex; gap: 10px; align-items: baseline; font-size: 14px; }
+  .ref-row .id { flex: none; font: 600 10px/1 var(--mono); letter-spacing: .08em; padding: 4px 7px; border-radius: 6px; border: 1px solid; }
+  .id.model { color: var(--trail); border-color: rgba(63,193,201,.4); }
+  .id.real { color: var(--food); border-color: rgba(245,184,65,.4); }
+  .ref-row .v { color: var(--muted); } .ref-row .v b { color: var(--ink); }
+  .warnref { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+  .btn.wide { width: 100%; margin-top: 12px; }
+
+  .limits { margin-top: 36px; border-top: 1px solid var(--line); padding-top: 6px; }
+  .limits ul { padding-left: 20px; color: var(--muted); max-width: 72ch; }
+  .limits li { margin: 8px 0; } .limits li b { color: var(--ink); }
+  footer { margin-top: 36px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
+  footer ol { padding-left: 18px; } footer li { margin: 4px 0; }
+  footer a, .explain a { color: var(--trail); }
+  @media (max-width: 560px) {
+    .stage { aspect-ratio: 4 / 3; }
+    .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .tabs .long, .tabs .num { display: none; }
+    .tabs button { justify-content: center; padding: 9px 4px; font-size: 13px; }
+    .under { flex-direction: column; align-items: stretch; }
+    .transport { width: 100%; }
+    .transport .seg { flex: 1; }
+    .transport .seg button { flex: 1; padding: 8px 2px; }
+  }
+  /* Capture mode (?capture): enlarged mouse pointer that shrinks briefly on press */
+  #cursor { position: fixed; left: 0; top: 0; width: 34px; height: 34px; pointer-events: none; z-index: 10; transform-origin: 4px 3px; transition: transform .08s; filter: drop-shadow(0 2px 4px rgba(0,0,0,.6)); }
+  #cursor.down { transform: scale(.84); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">A World in Questions · Try it yourself</p>
+    <h1>Run the ant colony yourself</h1>
+    <p class="lede">Four rules, no leader, and no ant knows where the food is. This page runs <b>the same simulation code as the video</b>. Everything moving here is our model, not real ants; results from real experiments are labelled as such.</p>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Experiment">
+    <button role="tab" data-mode="forage" aria-selected="true"><span class="num">1</span><span>Free foraging</span></button>
+    <button role="tab" data-mode="bridge" aria-selected="false"><span class="num">2</span><span>Double bridge<span class="long">, 1989</span></span></button>
+    <button role="tab" data-mode="shortcut" aria-selected="false"><span class="num">3</span><span>Late shortcut</span></button>
+  </nav>
+
+  <div class="stage" id="stage">
+    <canvas id="cv" width="1920" height="1080" role="img" aria-label="Ant colony simulation"></canvas>
+    <div class="chip" id="speedchip"></div>
+    <div class="chip badge">OUR MODEL</div>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+
+  <div class="under">
+    <div class="stats">
+      <span data-for="forage">Ants out <b id="s-out">0</b></span>
+      <span data-for="forage">Food brought home <b id="s-deliv">0</b></span>
+      <span data-for="bridge shortcut">Short branch, last 2 min <b id="s-share">–</b> <canvas id="spark" width="192" height="44" aria-hidden="true"></canvas></span>
+      <span data-for="bridge shortcut">Choices at the forks <b id="s-cross">0</b> / <span id="s-target">1,000</span></span>
+    </div>
+    <div class="transport">
+      <button class="btn primary" id="play">Pause</button>
+      <button class="btn" id="reset">New run</button>
+      <div class="seg" id="speeds" role="group" aria-label="Simulation speed"></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <section class="explain">
+      <div data-for="forage">
+        <h2>The four rules</h2>
+        <ol class="rules">
+          <li class="rule"><div><span class="tag">Rule 1</span><b>Wander.</b><p>Each ant walks forward with a little random wobble.</p></div><span class="always">always on</span></li>
+          <li class="rule"><div><span class="tag">Rule 2</span><b>Carry food home, mark the way.</b><p>An ant that finds food carries it home. Like Argentine ants, ours leave scent in both directions. Ours leave much more when carrying food; that ratio is our choice, to make trails visible.</p></div><span class="always">always on</span></li>
+          <li class="rule" id="rule3"><div><span class="tag">Rule 3</span><b>Follow the scent.</b><p>Ants smell ahead to the left, centre and right, and tend to turn toward the stronger smell.</p></div><label class="switch"><input type="checkbox" id="r-follow" checked><span></span><i class="sr">Rule 3 on</i></label></li>
+          <li class="rule" id="rule4"><div><span class="tag">Rule 4</span><b>Scent fades.</b><p>Trails slowly evaporate unless ants keep walking them.</p></div><label class="switch"><input type="checkbox" id="r-evap" checked><span></span><i class="sr">Rule 4 on</i></label></li>
+        </ol>
+        <h2>Things to try</h2>
+        <ol class="try">
+          <li><b>Move the food.</b> Drag the gold food pile somewhere new. How long until the colony finds it?</li>
+          <li><b>Draw a wall</b> across the trail with the Wall tool, and watch the ants route around it.</li>
+          <li><b>Trap the ants.</b> Turn off <i>Rule 4: Scent fades</i>, wait for a strong trail, then move the food. Watch the food counter stall.</li>
+          <li><b>Take away following.</b> Turn off <i>Rule 3</i>. A few ants still stumble onto food, but no trail ever forms.</li>
+        </ol>
+      </div>
+
+      <div data-for="bridge" hidden>
+        <h2>The double bridge</h2>
+        <p>In 1989, Goss, Aron, Deneubourg and Pasteels gave a colony of Argentine ants a bridge to food that split into two branches, one twice as long as the other. <b>In all 14 runs, the colony ended up on the short branch.</b></p>
+        <p>Our version uses the researchers' own model. Every ant arriving at a fork picks a branch with a chance that grows with the scent already on it, <code>(k&nbsp;+&nbsp;S)<sup>n</sup></code>, with k&nbsp;=&nbsp;20 and n&nbsp;=&nbsp;2. Ants mark the branch at every fork, in both directions, and in the default setting the scent never fades.</p>
+        <p>Each run is scored the way the paper scored its model: of the 501st to 1,000th choices at the forks, how many went to the short branch? Run it a few times. It doesn't always work.</p>
+      </div>
+
+      <div data-for="shortcut" hidden>
+        <h2>The late shortcut</h2>
+        <p>Same bridge, but the short branch is missing at first. In the real experiment it was added after 30 minutes, once the colony had settled on the long branch. <b>Only 2 of 18 colonies switched to it.</b></p>
+        <p>Here the short branch opens after 1,000 seconds (about 1,000 choices at the forks). Each run is scored on the 1,501st to 2,000th choices. The rule that finds the short path when both are open can also lock the colony into the old one. Try making the scent fade: does the colony switch now?</p>
+      </div>
+    </section>
+
+    <aside class="panel" id="panel">
+      <div data-for="forage">
+        <h3>Tool</h3>
+        <div class="seg tools" role="group" aria-label="Tool">
+          <button data-tool="food" aria-pressed="true">Food</button>
+          <button data-tool="wall" aria-pressed="false">Wall</button>
+          <button data-tool="erase" aria-pressed="false">Erase</button>
+        </div>
+        <p class="hint" id="toolhint"></p>
+        <h3>Settings</h3>
+        <label class="slider"><span>Number of ants <output id="o-ants"></output></span><input id="ants" type="range" min="50" max="1500" step="50" value="400"></label>
+        <label class="slider"><span>How strongly ants follow scent (n) <output id="o-n"></output></span><input id="n" type="range" min="0" max="4" step="0.5" value="2"></label>
+        <label class="slider"><span>Scent fades: half-life <output id="o-evap"></output></span><input id="evap" type="range" min="2" max="120" step="1" value="20"></label>
+        <p class="hint">Simulated seconds, shortened so trails come and go on screen. Real Argentine ant trails last around half an hour (Goss et al. 1989).</p>
+        <p class="hint">Changing the number of ants starts a new run. Random seed <code id="seed"></code>.</p>
+      </div>
+
+      <div data-for="bridge shortcut" hidden>
+        <h3>Settings</h3>
+        <label class="slider"><span>Long branch length <output id="o-ratio"></output></span><input id="ratio" type="range" min="1" max="3" step="0.25" value="2"></label>
+        <label class="slider"><span>How strongly ants follow scent (n) <output id="o-bn"></output></span><input id="bn" type="range" min="1" max="4" step="0.5" value="2"></label>
+        <label class="slider"><span>Scent fades: half-life <output id="o-bevap"></output></span><input id="bevap" type="range" min="0" max="60" step="5" value="0"></label>
+        <p class="hint">Changing a setting clears your results. Random seed <code id="bseed"></code>.</p>
+
+        <h3 id="res-title">Your runs</h3>
+        <div class="hist" id="hist"></div>
+        <div class="hist-x"><span>0–20%</span><span>20–40</span><span>40–60</span><span>60–80</span><span>80–100%</span></div>
+        <p class="hist-cap" id="hist-cap"></p>
+        <button class="btn wide" id="batch">Run 100 more instantly</button>
+        <div class="refs" id="refs"></div>
+        <p class="warnref" id="warnref" hidden>The comparison numbers are for the default settings (2× longer, n&nbsp;=&nbsp;2, scent never fades).</p>
+      </div>
+    </aside>
+  </div>
+
+  <section class="limits">
+    <h2>What this model can't tell you</h2>
+    <ul>
+      <li><b>One scent here. Real ants use several,</b> including a "don't go this way" signal (Robinson et al. 2008).</li>
+      <li><b>No landmarks, no memory.</b> Real ants use both alongside scent (Evison et al. 2008).</li>
+      <li><b>Our numbers are chosen, not measured.</b> Speed, scent strength and fading are picked to make the pattern visible.</li>
+      <li><b>Even the rule is debated.</b> One study of Argentine ants finds a simpler response to scent than the n&nbsp;=&nbsp;2 rule (Perna et al. 2012).</li>
+      <li><b>Can ≠ does.</b> A simulation shows these rules <i>can</i> produce the behaviour. It doesn't prove real ants use exactly these rules. Experiments show what's real.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>From the video <i id="video-title"></i> by A World in Questions<span id="video-link-wrap" hidden>: <a id="video-link" href="#">watch it here</a></span>.<span id="code-link-wrap" hidden> The simulation code is open source (MIT): <a id="code-link" href="#">source code</a>.</span> Made with AI assistance; content reviewed by editor Friday.</p>
+    <p>Sources</p>
+    <ol>
+      <li>Goss, Aron, Deneubourg &amp; Pasteels (1989). Self-organized shortcuts in the Argentine ant. <i>Naturwissenschaften</i> 76: 579–581.</li>
+      <li>Deneubourg, Aron, Goss &amp; Pasteels (1990). The self-organizing exploratory pattern of the Argentine ant. <i>J. Insect Behavior</i> 3: 159–168.</li>
+      <li>Robinson, Green, Jackson, Holcombe &amp; Ratnieks (2008). Modelling the role of trail pheromone decay in a large-scale ant colony. <i>Insectes Sociaux</i> 55: 246–251.</li>
+      <li>Evison, Petchey, Beckerman &amp; Ratnieks (2008). Combined use of pheromone trails and visual landmarks by the common garden ant <i>Lasius niger</i>. <i>Behav. Ecol. Sociobiol.</i> 63: 261–267.</li>
+      <li>Perna et al. (2012). Individual rules for trail pattern formation in Argentine ants. <i>PLoS Comput. Biol.</i> 8(7): e1002592.</li>
+    </ol>
+  </footer>
+</main>
+<!--APP-->
+</body>
+</html>
