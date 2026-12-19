@@ -315,7 +315,7 @@ for (const id of ['r-follow', 'r-evap']) $(id).addEventListener('change', applyF
 // Filled in at release time. Empty links are hidden; the "open source" line only appears together with the source-code link
 const SITE = {
   videoTitle: 'How Ants Find the Shortest Path With No Leader', // final video title
-  videoUrl: '',
+  videoUrl: 'https://youtu.be/1b0EYooAPmg',
   codeUrl: 'https://github.com/singularitybound/a-world-in-questions',
 };
 $('video-title').textContent = SITE.videoTitle;
