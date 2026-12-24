@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Run the Lake Yourself · A World in Questions</title>
+<style>
+:root{--bg:#12161D;--panel:#1A1F28;--line:#2C3645;--ink:#EDE8DF;--mut:#97A1B2;--amber:#F5B841;--coral:#FF5E7E;--teal:#3FC1C9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Inter,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+#stage{position:relative;flex:0 0 auto;height:max(360px,calc(100vh - 196px));display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0e1218}
+#stage canvas#scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#hud{position:absolute;left:32px;top:22px;pointer-events:none}
+#hud h1{margin:0 0 6px;font-size:17px;font-weight:700;color:var(--mut)}
+#year{font:600 22px/1 "IBM Plex Mono",ui-monospace,monospace;color:var(--mut);letter-spacing:1px}
+#fishRow{display:flex;align-items:baseline;gap:12px;margin-top:8px}#fish{font:600 60px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:-1px}#fishRow span{color:var(--mut);font-size:19px}
+#fishTrack{width:260px;height:8px;border-radius:4px;background:#2C3645;margin-top:10px;overflow:hidden}#fishBar{height:100%;background:var(--teal);border-radius:4px}#fishBar.low{background:var(--coral)}
+
+#status{margin-top:8px;font-size:21px;font-weight:700;color:var(--coral);min-height:28px}
+#regimeNow{position:absolute;right:28px;top:72px;font-size:26px;font-weight:800;pointer-events:none;text-align:right;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+#note{position:absolute;right:28px;top:112px;font-size:19px;color:var(--amber);pointer-events:none;white-space:nowrap;text-align:right;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+#chart{position:absolute;left:32px;bottom:22px;width:360px;height:150px;pointer-events:none}
+#badge{position:absolute;right:28px;top:22px;border:2px solid var(--teal);color:var(--teal);border-radius:999px;padding:6px 16px;font:700 15px Inter,system-ui,sans-serif;letter-spacing:.4px;background:rgba(18,22,29,.6);pointer-events:none}
+#ui{flex:0 0 auto;background:var(--panel);border-top:1px solid var(--line);padding:18px 32px 20px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1.8fr) auto;gap:14px 40px;align-items:center}
+.rules{display:flex;flex-wrap:wrap;gap:8px}button{font:600 16px Inter,system-ui,sans-serif;color:var(--ink);background:transparent;border:1.5px solid #3b475a;border-radius:10px;padding:10px 15px;min-height:44px;cursor:pointer}button:hover{background:#242c38}button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sl{display:grid;grid-template-columns:200px 1fr 116px;align-items:center;gap:14px;height:32px}.sl output{font:600 16px "IBM Plex Mono",ui-monospace,monospace}input[type=range]{width:100%;accent-color:var(--ink);height:28px}.off{opacity:.35}
+.ck{display:flex;align-items:center;gap:10px;height:32px}.ck input{width:20px;height:20px;accent-color:var(--amber)}
+.act{display:flex;flex-wrap:wrap;gap:8px;max-width:300px}
+footer{background:var(--bg);color:var(--mut);font-size:14px;line-height:1.55;padding:18px 32px 28px;border-top:1px solid var(--line)}footer p{max-width:1100px;margin:0 0 10px}footer b{color:var(--ink)}footer ol{margin:4px 0 12px;padding-left:22px;max-width:1100px}footer a{color:var(--teal)}
+@media(max-width:900px){#ui{grid-template-columns:minmax(0,1fr);padding:14px 16px}#stage{height:62vw;min-height:300px}#fish{font-size:36px}#hud{left:16px;top:12px}#chart{display:none}#regimeNow{font-size:17px;top:auto;bottom:12px}#note{display:none}.sl{grid-template-columns:132px 1fr 104px;font-size:14px;height:auto;min-height:32px}}
+</style></head><body>
+<div id="stage"><canvas id="scene" width="1920" height="1080"></canvas>
+<div id="hud"><h1>Run the lake yourself</h1><div id="year">YEAR 1</div><div id="fishRow"><div id="fish">10,000</div><span>fish</span></div><div id="fishTrack"><div id="fishBar"></div></div><div id="status"></div></div>
+<div id="regimeNow">A · No rules</div><div id="note"></div>
+<canvas id="chart" width="720" height="300"></canvas>
+<div id="badge">Our model</div></div>
+<div id="ui">
+<div class="rules" role="group" aria-label="Rules"><button data-r="open">A · No rules</button><button data-r="state">B · An agency</button><button data-r="self">C · Their own rules</button></div>
+<div>
+<label class="sl" id="inspRow"><span>Boats checked each year</span><input id="insp" type="range" min="0" max="100" step="5" value="30"><output id="inspV">30%</output></label>
+<label class="sl" id="seeRow"><span>How far people can see</span><input id="see" type="range" min="0" max="4" step="1" value="3"><output id="seeV">small lake</output></label>
+<label class="sl"><span>Outside boats</span><input id="outs" type="range" min="0" max="20" step="1" value="0"><output id="outV">0</output></label>
+<label class="ck" id="recRow"><input id="rec" type="checkbox"><span>Outside boats must follow the village rules</span></label>
+</div>
+<div class="act"><button id="play">Pause</button><button id="restart">Start over</button><button id="seed">New village</button></div></div>
+<footer><p><b>What this is.</b> The lake from the video: twenty fishers and fish that grow back, but only if enough are left. Every year each fisher who made money adds to their boat, and each who lost money cuts back. <b>A</b> has no rules. <b>B</b> has an agency that sets a quota from a survey (a little out of date and a little wrong), checks some boats at the end of the year, and fines what was over. <b>C</b> lets the fishers set the quota from what they see every day; they each spend a small slice of their time noticing, and fines start small and step up, until a third slip means a year off the water. Change a rule while it runs: it takes effect from the next year. The crates on the pier are this year's income: one crate is a tenth of the best a year can bring in the long run. Outside boats come in from the river mouth; under C they ignore the village rules unless the box is ticked.</p><p><b>What it is not.</b> This is not any real lake. Every number in it is ours: how fast the fish grow back, what a boat costs, how much each fisher cares about cheating. Our model only says which rules hold and why. The real experiments and field cases it is checked against are in the video.</p><p>Sources</p><ol><li>Ostrom (1990). <i>Governing the Commons: The Evolution of Institutions for Collective Action</i>. Cambridge University Press.</li><li>Ostrom, Gardner &amp; Walker (1994). <i>Rules, Games, and Common-Pool Resources</i>. University of Michigan Press.</li><li>Hardin (1968). The Tragedy of the Commons. <i>Science</i> 162: 1243–1248.</li><li>Cox, Arnold &amp; Villamayor Tomás (2010). A review of design principles for community-based natural resource management. <i>Ecology and Society</i> 15(4): 38.</li><li>Costello, Gaines &amp; Lynham (2008). Can catch shares prevent fisheries collapse? <i>Science</i> 321: 1678–1681.</li></ol>
+<p>Video: <span id="video-title"></span><span id="video-link-wrap" hidden> · <a id="video-link" href="#">watch</a></span><span id="code-link-wrap" hidden> · <a id="code-link" href="#">code</a></span></p><p>A World in Questions · by Friday</p></footer>
+<script type="module">/*BUNDLE*/</script>
+</body></html>

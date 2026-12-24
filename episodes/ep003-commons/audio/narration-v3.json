@@ -1,0 +1,366 @@
+[
+ {
+  "id": "P01",
+  "chapter": "1. Thirty-two years",
+  "text": "In nineteen sixty-eight, boats off Newfoundland pulled eight hundred and ten thousand tonnes of northern cod out of the sea.",
+  "pause": 0.0,
+  "sha": "1f784aac535f"
+ },
+ {
+  "id": "P02",
+  "chapter": "1. Thirty-two years",
+  "text": "On July second, nineteen ninety-two, Canada closed the fishery. About thirty thousand people in the province lost their work. For years, the quotas had been set too high.",
+  "pause": 0.0,
+  "sha": "cc56c56f9db5"
+ },
+ {
+  "id": "P03",
+  "chapter": "1. Thirty-two years",
+  "text": "The ban was meant to last two years. The moratorium lasted thirty-two.",
+  "pause": 0.0,
+  "sha": "ed4d0183af8c"
+ },
+ {
+  "id": "P04",
+  "chapter": "1. Thirty-two years",
+  "text": "There's a famous name for what happened. In nineteen sixty-eight, Garrett Hardin called it the tragedy of the commons. When a resource belongs to everyone, everyone takes a little more, and it runs out. \"Freedom in a commons,\" he wrote, \"brings ruin to all.\"",
+  "pause": 0.0,
+  "sha": "667278e34b01"
+ },
+ {
+  "id": "P05",
+  "chapter": "1. Thirty-two years",
+  "text": "But is it really a law of nature? Let's find out.",
+  "pause": 0.0,
+  "sha": "fd0010b5ed32"
+ },
+ {
+  "id": "P06",
+  "chapter": "2. Make your guess",
+  "text": "Here's a lake. Twenty fishers share it, and the fish grow back every year. We'll run it for fifty years, three different ways. Make your guess: which village earns the most from its lake? A: no rules. Fish as much as you like. B: an outside agency sets a quota for each boat, and sends an inspector now and then. Or C: the fishers make their own rules, watch each other, and punish cheaters, a little at first, and more if they do it again.",
+  "pause": 0.0,
+  "sha": "688bd80c481b"
+ },
+ {
+  "id": "P07",
+  "chapter": "2. Make your guess",
+  "text": "Lock it in.",
+  "pause": 2.0,
+  "sha": "ff10e2a1144e"
+ },
+ {
+  "id": "P08",
+  "chapter": "2. Make your guess",
+  "text": "We're going to build this lake in code, and run it hundreds of times. Then we'll check what we find against real villages, a Nobel Prize, and a lab full of people playing for real money.",
+  "pause": 0.0,
+  "sha": "ca863b8c50ff"
+ },
+ {
+  "id": "P09",
+  "chapter": "3. Building a lake",
+  "text": "Rule one: the fish grow back. A full lake holds ten thousand fish. A lake that's half full grows back fastest, because there are plenty of parents and plenty of room. And if the fish drop below five percent, there are too few to find each other, and they can't recover at all.",
+  "pause": 0.5,
+  "sha": "9ed57eb11212"
+ },
+ {
+  "id": "P10",
+  "chapter": "3. Building a lake",
+  "text": "Rule two: boats catch fish. The more fish in the lake, the more each trip brings back. Every trip costs fuel and time. As long as the catch is worth more than the trip, it pays to go out, and that's true until the lake is down to its last four percent.",
+  "pause": 0.5,
+  "sha": "1e76946e8173"
+ },
+ {
+  "id": "P11",
+  "chapter": "3. Building a lake",
+  "text": "Rule three: when fishing pays, people invest. Any year a fisher makes money, they add ten percent to their boat. Bigger nets, a better engine.",
+  "pause": 0.0,
+  "sha": "79923f803ed9"
+ },
+ {
+  "id": "P12",
+  "chapter": "3. Building a lake",
+  "text": "That's the whole world. One more thing: there's a best-possible income this lake can pay forever, about when it's half full. We'll call that one hundred percent, and score every village against it.",
+  "pause": 0.0,
+  "sha": "c7a05c07ec8a"
+ },
+ {
+  "id": "P13",
+  "chapter": "4. No rules",
+  "text": "Let's start with A. No rules. And the first year is wonderful. The lake is full, every boat comes home heavy, and everyone makes money.",
+  "pause": 0.0,
+  "sha": "9be09060e71a"
+ },
+ {
+  "id": "P14",
+  "chapter": "4. No rules",
+  "text": "So everyone adds a bit to their boat. And the catch is a little smaller. So they add a bit more. By year twelve, the fleet is three times as big, and it's bringing home less than half as much as in year one.",
+  "pause": 0.6,
+  "sha": "ce1d768acc67"
+ },
+ {
+  "id": "P15",
+  "chapter": "4. No rules",
+  "text": "In year thirteen, the lake falls below ten percent. Two years later, fishing doesn't pay at all, and the boats stay home. But it's too late. There are too few fish left to recover.",
+  "pause": 1.5,
+  "sha": "7fa90663ddee"
+ },
+ {
+  "id": "P16",
+  "chapter": "4. No rules",
+  "text": "We ran this lake fifty times, with different luck each time. Fifty out of fifty collapsed. Faster-growing fish, slower-growing fish, cheaper fishing: we tried twenty combinations, and the lake collapsed in every one. Only the timing moved, between year nine and year seventeen.",
+  "pause": 0.0,
+  "sha": "ff7d4153d05d"
+ },
+ {
+  "id": "P17",
+  "chapter": "4. No rules",
+  "text": "Nobody here is a villain. Look at it from one boat. If you add a bigger net, you get the extra fish. The cost, a slightly emptier lake, is split twenty ways. Hardin made exactly this point.",
+  "pause": 0.0,
+  "sha": "802eee9e6152"
+ },
+ {
+  "id": "P18",
+  "chapter": "4. No rules",
+  "text": "But here's something we didn't expect. The real killer isn't fishing. It's investing. If nobody ever adds to their boat, and the fleet starts at a sensible size, this same lake survives all fifty years. Let the fleet grow just five percent a year, and it collapses in year twenty-one.",
+  "pause": 0.0,
+  "sha": "855f1799473d"
+ },
+ {
+  "id": "P19",
+  "chapter": "4. No rules",
+  "text": "And when fishing is expensive, the lake doesn't die. It just sits at the point where nobody makes any money. Economists worked that out in nineteen fifty-four.",
+  "pause": 0.7,
+  "sha": "1ba2901c10eb"
+ },
+ {
+  "id": "P20",
+  "chapter": "5. Rules from outside",
+  "text": "Now B. An agency surveys the lake once a year, and sets a total catch that the fish can replace. Each boat gets an equal share.",
+  "pause": 0.0,
+  "sha": "eafe08356bcf"
+ },
+ {
+  "id": "P21",
+  "chapter": "5. Rules from outside",
+  "text": "But a quota is just a number. Once you've filled yours, should you keep going? Our fishers do the sums. What's one extra fish worth? What are the odds of getting caught, and how big is the fine? And everyone has a conscience, some bigger than others.",
+  "pause": 0.0,
+  "sha": "4a9407147f57"
+ },
+ {
+  "id": "P22",
+  "chapter": "5. Rules from outside",
+  "text": "Say the inspector checks one boat in ten each year, and fines three times the value of the extra fish. Fifteen of our twenty fishers decide that's worth the risk. All fifty lakes collapse, about four years later than with no rules at all. A rule that's barely enforced is barely a rule.",
+  "pause": 0.8,
+  "sha": "0e2b3430601a"
+ },
+ {
+  "id": "P23",
+  "chapter": "5. Rules from outside",
+  "text": "Check three boats in ten, and almost nobody cheats. All fifty lakes survive, earning eighty-two percent of the best possible. The line is roughly here: the chance of being caught, times the fine, has to be worth more than the extra fish.",
+  "pause": 0.5,
+  "sha": "4e7a0afb7dca"
+ },
+ {
+  "id": "P24",
+  "chapter": "5. Rules from outside",
+  "text": "But inspectors aren't free. The village pays for them through its licence fees. Check every boat, every year, and the lake is perfectly safe, but income drops to fifty-nine percent. Three boats in ten turns out to be about the best the agency can do here.",
+  "pause": 0.7,
+  "sha": "7f162752194c"
+ },
+ {
+  "id": "P25",
+  "chapter": "6. Rules from inside",
+  "text": "Now C. The fishers meet, and set the yearly total themselves, using the same formula as the agency. They're on the water every day, so they know roughly how many fish there are.",
+  "pause": 0.5,
+  "sha": "3e57775fbefa"
+ },
+ {
+  "id": "P26",
+  "chapter": "6. Rules from inside",
+  "text": "Then they watch each other. On a small lake like this one, a boat that's still fishing after its quota is easy to spot, so it doesn't take much. Each fisher gives up about half a day a year to keep an eye out.",
+  "pause": 0.6,
+  "sha": "d973e963a6dd"
+ },
+ {
+  "id": "P27",
+  "chapter": "6. Rules from inside",
+  "text": "And the punishment grows. The first time you're caught, you pay for what you took. The second time, three times as much. The third time, you sit out a whole year.",
+  "pause": 0.5,
+  "sha": "601ebcf49d09"
+ },
+ {
+  "id": "P28",
+  "chapter": "6. Rules from inside",
+  "text": "All fifty lakes survive, at ninety-six percent of the best possible. People do still try it. In our featured run, someone gets caught about once every three years. They pay up, and nobody ever reaches a third strike. But take the fines away, keep the same light watching, and every lake collapses. A village with no fines can survive, but only by watching twenty-five times as hard, and it earns less. The fines are what let the village watch so little.",
+  "pause": 1.0,
+  "sha": "2f1a7e510cc3"
+ },
+ {
+  "id": "P29",
+  "chapter": "7. So which one wins?",
+  "text": "So, B or C? On this lake, each run at its own best setting, C wins clearly. Ninety-six percent against eighty-two. But that's not the whole answer to the guess. It depends. On two things you can actually see.",
+  "pause": 0.0,
+  "sha": "fbaf52986200"
+ },
+ {
+  "id": "P30",
+  "chapter": "7. So which one wins?",
+  "text": "First, a warning. We built this lake small, so every boat is in plain sight. That was our choice. It's not what every fishery looks like.",
+  "pause": 0.0,
+  "sha": "1b02b779940b"
+ },
+ {
+  "id": "P31",
+  "chapter": "7. So which one wins?",
+  "text": "Here's the first thing. Catching a cheater takes work, for neighbours and inspectors alike. On our lake, a neighbour who's out there anyway can do it in a couple of hours. Our inspector has to travel in, board, and count. We set that at eight weeks of work.",
+  "pause": 0.5,
+  "sha": "4dc5976b2594"
+ },
+ {
+  "id": "P32",
+  "chapter": "7. So which one wins?",
+  "text": "Slide both along that ruler, and at the same price per catch, the inspector does about as well as the neighbours, and better once catching gets expensive. Neighbours don't watch better. They watch cheaper. So C wins where locals can see each other easily, on a small lake, a single bay, a village pasture. Out on open water, where nobody can see anybody, the village would have to spend a fortune on watching, and the agency comes out ahead.",
+  "pause": 0.8,
+  "sha": "3be9d3187ac7"
+ },
+ {
+  "id": "P33",
+  "chapter": "7. So which one wins?",
+  "text": "The second thing is outsiders. Let five boats from somewhere else onto the lake. They never joined the meeting, and the village has no power to fine them. Every lake collapses, around year twenty-one. Under B, the inspector can fine anyone, and the same five boats barely matter.",
+  "pause": 0.5,
+  "sha": "273efeeb26c9"
+ },
+ {
+  "id": "P34",
+  "chapter": "7. So which one wins?",
+  "text": "But there's a fix. Suppose the government simply recognises the village's rules, so they apply to everyone who fishes here. Now even twenty outside boats can't break it. The lake does just as well as before. The best answer here isn't B or C. It's C, backed by B.",
+  "pause": 1.0,
+  "sha": "143d58038925"
+ },
+ {
+  "id": "P35",
+  "chapter": "8. The real world",
+  "text": "These two conditions show up in real fisheries. The political scientist Elinor Ostrom collected cases like this from all over the world. One was Alanya, on Turkey's south coast, studied by Fikret Berkes. About a hundred fishers there spent over a decade working out their own system. Each September they drew lots for named fishing spots, then moved one spot along every day, so everyone got the good spots in turn. Anyone fishing out of place was seen by the very people who had drawn that spot.",
+  "pause": 0.0,
+  "sha": "8466e8980918"
+ },
+ {
+  "id": "P36",
+  "chapter": "8. The real world",
+  "text": "But Ostrom rated Alanya fragile, for exactly our second reason. It never settled who's allowed in.",
+  "pause": 0.0,
+  "sha": "0b6d126ce021"
+ },
+ {
+  "id": "P37",
+  "chapter": "8. The real world",
+  "text": "In the Swiss village of Törbel, she found a rule written in fifteen seventeen: no one may send more cows up to the summer pasture than they can feed through the winter. The village had run its pastures this way for at least five centuries.",
+  "pause": 0.5,
+  "sha": "983bf10d5f66"
+ },
+ {
+  "id": "P38",
+  "chapter": "8. The real world",
+  "text": "In two thousand nine, that political scientist became the first woman to win the Nobel Prize in economics.",
+  "pause": 0.0,
+  "sha": "14fdbbead94b"
+ },
+ {
+  "id": "P39",
+  "chapter": "8. The real world",
+  "text": "She also tested it in a lab. Groups of eight shared a pool of money that worked like our lake: take too much together, and everyone earns less.",
+  "pause": 0.0,
+  "sha": "aab62628fa43"
+ },
+ {
+  "id": "P40",
+  "chapter": "8. The real world",
+  "text": "When the groups couldn't talk or punish, they kept just twenty-one percent of what the pool could have paid. When they could punish each other but not talk, they punished so much that, after paying for it, they kept nine percent. But groups that talked, and agreed on their own punishments, kept ninety percent, even after paying for them.",
+  "pause": 0.8,
+  "sha": "1bdf10c592c7"
+ },
+ {
+  "id": "P41",
+  "chapter": "8. The real world",
+  "text": "That's the same score we used for our lake, in a very different setup. We didn't copy her experiment, and our simulated fishers don't care who wrote the rules. Her real people did. The groups that did best were the ones that chose their own punishments.",
+  "pause": 0.0,
+  "sha": "4debad97e6ba"
+ },
+ {
+  "id": "P42",
+  "chapter": "8. The real world",
+  "text": "And Hardin? Thirty years after his famous paper, he wrote that his biggest mistake was leaving out one word. Unmanaged. Free-for-all commons do get ruined. Managed ones, he said, may work, or may fail.",
+  "pause": 0.0,
+  "sha": "3d3be45a6466"
+ },
+ {
+  "id": "P43",
+  "chapter": "8. The real world",
+  "text": "Some well-run fisheries use another tool entirely: private shares of the catch that can be bought and sold. Fisheries with catch shares were about half as likely to have collapsed, though the authors warn they may simply have been in better shape to begin with. Our model doesn't test that idea at all.",
+  "pause": 0.0,
+  "sha": "c6b1652f7ac6"
+ },
+ {
+  "id": "P44",
+  "chapter": "8. The real world",
+  "text": "Researchers who went back over the cases found that private, government and community ownership have all succeeded, and all failed. Ostrom herself warned against any single cure, including her own.",
+  "pause": 0.7,
+  "sha": "b8d627fa573d"
+ },
+ {
+  "id": "P45",
+  "chapter": "9. What this model can't tell you",
+  "text": "Now for the part we never skip: what this model can't tell you.",
+  "pause": 0.0,
+  "sha": "966d1056052b"
+ },
+ {
+  "id": "P46",
+  "chapter": "9. What this model can't tell you",
+  "text": "We handed both villages a sensible quota. Real villages argue, and real agencies get the numbers wrong. In Newfoundland, the scientists' estimates of the cod stock turned out to be too high. We picked the costs of watching ourselves. So trust the direction, not the exact percentages. And in our model, a bigger village only means more people sharing the cost. In real life, more people also means more strangers and harder meetings.",
+  "pause": 0.0,
+  "sha": "aaad34b50d6d"
+ },
+ {
+  "id": "P47",
+  "chapter": "9. What this model can't tell you",
+  "text": "And one more. Real communities almost always start with small penalties and step them up. In our model, a gentle first fine and a harsh one worked equally well. The case for starting small comes from the field, not from this simulation.",
+  "pause": 0.7,
+  "sha": "f8328d2fc5e9"
+ },
+ {
+  "id": "P48",
+  "chapter": "10. Your commons",
+  "text": "You probably don't fish. But you share things. A fridge at work. A kitchen. A group chat. And the same two questions apply. Can people see what everyone else is doing? And is it clear who's in?",
+  "pause": 0.0,
+  "sha": "d78e30260cff"
+ },
+ {
+  "id": "P49",
+  "chapter": "10. Your commons",
+  "text": "Here are three rules that come out of all this. One: decide the rules together, with the people they apply to. In the lab, the groups that did that kept ninety percent. Two: make slips easy to see, and let the people who are already there do the noticing. In our lake, that's where neighbours win. Three: start small, then step up. That one comes from Ostrom's field cases, and from a review of ninety-one studies of her principles.",
+  "pause": 0.0,
+  "sha": "0273389f8b8d"
+ },
+ {
+  "id": "P50",
+  "chapter": "10. Your commons",
+  "text": "You can run this lake yourself. Change the rules, the inspector, how far people can see, and who's allowed in, and watch what happens to the fish. The link is in the description.",
+  "pause": 0.0,
+  "sha": "f2ab0be70c6b"
+ },
+ {
+  "id": "P51",
+  "chapter": "10. Your commons",
+  "text": "And Newfoundland's cod? In twenty twenty-four, Canada ended the moratorium, with a first-year catch limit of eighteen thousand tonnes. In nineteen sixty-eight, they took eight hundred and ten thousand.",
+  "pause": 0.6,
+  "sha": "7f098c6d1984"
+ },
+ {
+  "id": "P52",
+  "chapter": "10. Your commons",
+  "text": "A commons doesn't have to end in tragedy. But it doesn't look after itself either. Someone has to count the boats.",
+  "pause": 0.0,
+  "sha": "9f0f2a168ba7"
+ }
+]

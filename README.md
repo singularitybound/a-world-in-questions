@@ -9,18 +9,23 @@ Play with the colony in your browser: `docs/ants/index.html` (published with Git
 **Episode 2 — Why Back-to-Front Boarding Is So Slow**
 Board the plane yourself: `docs/boarding/index.html` (published with GitHub Pages).
 
+**Episode 3 — A 500-Year-Old Rule for Sharing Anything**
+Run the lake yourself: `docs/commons/index.html` (published with GitHub Pages).
+
 ## What's here
 
 | Folder | What it is |
 |---|---|
-| `engine/` | Deterministic simulation engine (seeded RNG, pheromone fields) and the models: free-foraging ants, the double bridge, airplane boarding (`engine/models/boarding.ts`) |
+| `engine/` | Deterministic simulation engine (seeded RNG, pheromone fields) and the models: free-foraging ants, the double bridge, airplane boarding (`engine/models/boarding.ts`), the shared lake (`engine/models/commons.ts`) |
 | `web/src/` | The ants page (`npm run web:build` writes it to `web/dist/`) |
 | `web/ep002c/` | The boarding page (`npm run web:boarding` writes it to `docs/boarding/`) |
+| `web/ep003/` | The lake page (`npm run web:commons` writes it to `docs/commons/`) |
 | `docs/` | The built page, served by GitHub Pages |
-| `studio/` | The Remotion projects that render every shot in 4K: episode 1 in `studio/src/` (`npm run studio`), episode 2 in `studio/src/ep002c/` (`npm run studio:boarding`) |
-| `scripts/` | Batch runs behind the numbers in the videos (e.g. `bridge-runs.ts`, `sweep-foraging.ts`; for episode 2, `ep002c-facts.ts` and `ep002c-climb.ts`) |
+| `studio/` | The Remotion projects that render every shot in 4K: episode 1 in `studio/src/` (`npm run studio`), episode 2 in `studio/src/ep002c/` (`npm run studio:boarding`), episode 3 in `studio/src/ep003/` (`npm run studio:commons`) |
+| `scripts/` | Batch runs behind the numbers in the videos (e.g. `bridge-runs.ts`, `sweep-foraging.ts`; for episode 2, `ep002c-facts.ts` and `ep002c-climb.ts`; for episode 3, `ep003-sweep.ts` and `ep003-facts.ts`) |
 | `episodes/ep001-ants/build/` | Scenario configs and data used by the shots and the page |
 | `episodes/ep002-boarding/` | Simulation results (200 seeds per method) and narration word timings used by the episode 2 shots |
+| `episodes/ep003-commons/` | Narration word timings, paragraphs and pause table used by the episode 3 shots (the simulation numbers are in `studio/src/ep003/data.json`) |
 
 ## Run it
 
@@ -29,11 +34,13 @@ npm install
 npm test               # engine tests
 npm run web:build      # build the ants page
 npm run web:boarding   # build the boarding page
+npm run web:commons    # build the lake page
 npm run studio         # open the episode 1 shots in Remotion Studio
 npm run studio:boarding  # open the episode 2 shots
+npm run studio:commons   # open the episode 3 shots
 ```
 
-In episode 2, the short screen recording of the web page (one shot near the end) is not included; the rest renders from code.
+In episodes 2 and 3, the short screen recording of the web page (one shot near the end) is not included; the rest renders from code.
 
 Requires Node.js 22+.
 
