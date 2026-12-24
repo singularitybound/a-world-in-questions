@@ -1,0 +1,197 @@
+{
+ "bagMinutes": {
+  "mean": 2139.1,
+  "min": 1976.2,
+  "max": 2311.5,
+  "mmss": "35:39"
+ },
+ "rowfront": {
+  "time": {
+   "mean": 2706.5,
+   "min": 2515,
+   "max": 2916.4,
+   "mmss": "45:06"
+  },
+  "chain": {
+   "mean": 180,
+   "min": 180,
+   "max": 180,
+   "mmss": "3:00"
+  },
+  "bagsUpMean": 0.79,
+  "shareAtMostOneBag": 1,
+  "peakBags": {
+   "mean": 1,
+   "min": 1,
+   "max": 1,
+   "mmss": "0:01"
+  },
+  "luckyPairs": 0
+ },
+ "frontzones": {
+  "time": {
+   "mean": 1843.3,
+   "min": 1656,
+   "max": 2148.6,
+   "mmss": "30:43"
+  },
+  "chain": {
+   "mean": 112.6,
+   "min": 102,
+   "max": 126,
+   "mmss": "1:53"
+  },
+  "bagsUpMean": 1.16,
+  "shareAtMostOneBag": 0.689,
+  "peakBags": {
+   "mean": 3,
+   "min": 3,
+   "max": 3,
+   "mmss": "0:03"
+  },
+  "luckyPairs": 0.278
+ },
+ "rowback": {
+  "time": {
+   "mean": 2318.6,
+   "min": 2155.7,
+   "max": 2491,
+   "mmss": "38:39"
+  },
+  "chain": {
+   "mean": 180,
+   "min": 180,
+   "max": 180,
+   "mmss": "3:00"
+  },
+  "bagsUpMean": 0.92,
+  "shareAtMostOneBag": 1,
+  "peakBags": {
+   "mean": 1,
+   "min": 1,
+   "max": 1,
+   "mmss": "0:01"
+  },
+  "luckyPairs": 0
+ },
+ "zones": {
+  "time": {
+   "mean": 1538.6,
+   "min": 1352.2,
+   "max": 1719.4,
+   "mmss": "25:39"
+  },
+  "chain": {
+   "mean": 94.3,
+   "min": 84,
+   "max": 106,
+   "mmss": "1:34"
+  },
+  "bagsUpMean": 1.39,
+  "shareAtMostOneBag": 0.582,
+  "peakBags": {
+   "mean": 4.4,
+   "min": 3,
+   "max": 6,
+   "mmss": "0:04"
+  },
+  "luckyPairs": 0.3
+ },
+ "random": {
+  "time": {
+   "mean": 934.5,
+   "min": 786.7,
+   "max": 1098.8,
+   "mmss": "15:34"
+  },
+  "chain": {
+   "mean": 47,
+   "min": 37,
+   "max": 57,
+   "mmss": "0:47"
+  },
+  "bagsUpMean": 2.29,
+  "shareAtMostOneBag": 0.301,
+  "peakBags": {
+   "mean": 6.5,
+   "min": 5,
+   "max": 9,
+   "mmss": "0:07"
+  },
+  "luckyPairs": 0.45
+ },
+ "wilma": {
+  "time": {
+   "mean": 811.9,
+   "min": 718.3,
+   "max": 921.5,
+   "mmss": "13:32"
+  },
+  "chain": {
+   "mean": 45.3,
+   "min": 38,
+   "max": 54,
+   "mmss": "0:45"
+  },
+  "bagsUpMean": 2.64,
+  "shareAtMostOneBag": 0.214,
+  "peakBags": {
+   "mean": 6.8,
+   "min": 5,
+   "max": 9,
+   "mmss": "0:07"
+  },
+  "luckyPairs": 0.459
+ },
+ "pyramid": {
+  "time": {
+   "mean": 848,
+   "min": 750.2,
+   "max": 983.9,
+   "mmss": "14:08"
+  },
+  "chain": {
+   "mean": 50.2,
+   "min": 43,
+   "max": 60,
+   "mmss": "0:50"
+  },
+  "bagsUpMean": 2.52,
+  "shareAtMostOneBag": 0.298,
+  "peakBags": {
+   "mean": 7.6,
+   "min": 6,
+   "max": 10,
+   "mmss": "0:08"
+  },
+  "luckyPairs": 0.423
+ },
+ "steffen": {
+  "time": {
+   "mean": 440.2,
+   "min": 391,
+   "max": 483.5,
+   "mmss": "7:20"
+  },
+  "chain": {
+   "mean": 12,
+   "min": 12,
+   "max": 12,
+   "mmss": "0:12"
+  },
+  "bagsUpMean": 4.86,
+  "shareAtMostOneBag": 0.318,
+  "peakBags": {
+   "mean": 14.4,
+   "min": 13,
+   "max": 15,
+   "mmss": "0:14"
+  },
+  "luckyPairs": 0.939
+ },
+ "wins": {
+  "randomBeatsZones": 200,
+  "wilmaBeatsRandom": 200,
+  "steffenBeatsWilma": 200
+ }
+}

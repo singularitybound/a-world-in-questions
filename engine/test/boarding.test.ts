@@ -1,0 +1,12 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { board, boardTime, defaultBoarding as D, makeOrder, stowTimes, seatId, cellAt, type Method } from '../models/boarding.ts';
+const all: Method[] = ['random', 'zones', 'frontzones', 'rowback', 'blocks', 'wilma', 'steffen', 'pyramid', 'rowfront'];
+test('every seat gets exactly one person', () => { for (const m of all) assert.equal(new Set(makeOrder(m, 30, 3).map(seatId)).size, 180); });
+test('fast and full versions give the same total', () => { for (const m of all) for (let s = 1; s < 8; s++) { const o = makeOrder(m, 30, s), st = stowTimes(D, s); assert.ok(Math.abs(board(D, o, st).total - boardTime(D, o, st)) < 1e-9); } });
+test('same seed, same seat: stow time does not depend on boarding order', () => { assert.deepEqual(stowTimes(D, 5), stowTimes(D, 5)); });
+test('nobody passes and nobody gets too close', () => { const r = board(D, makeOrder('random', 30, 2), stowTimes(D, 2));
+  for (let t = 0; t < r.total; t += 7.3) { let ahead = 1e9; for (let n = 0; n < 180; n++) { if (t >= r.leave[n]) continue; const c = cellAt(r, n, t); assert.ok(c <= ahead - D.gapCells + 1.01, `n=${n} t=${t}`); ahead = c; } } });
+test('one person alone: walk + stow', () => { const st = stowTimes(D, 1); const s = { row: 9, col: 2 }; const r = board(D, [s], st); assert.ok(Math.abs(r.total - (9.5 * D.walk + st[seatId(s)])) < 1e-9); });
+test('the chain is connected end to end, and removing bags off the chain does not change the total', () => { for (const m of ['zones', 'random', 'steffen'] as Method[]) { const o = makeOrder(m, 30, 58), st = stowTimes(D, 58), r = board(D, o, st); const on = new Set(r.chain.map((l) => l.n));
+  for (let i = 1; i < r.chain.length; i++) assert.ok(r.chain[i].from >= r.chain[i - 1].to - 1e-9); const q = st.slice(); o.forEach((x, n) => { if (!on.has(n)) q[seatId(x)] = 1e-9; }); assert.ok(Math.abs(board(D, o, q).total - r.total) < 1e-9); } });

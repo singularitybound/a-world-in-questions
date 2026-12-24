@@ -1,0 +1,26 @@
+{
+ "zones": {
+  "tried": 4280,
+  "worstChange": 4.547473508864641e-13,
+  "allOffChainAtOnce": 4.547473508864641e-13,
+  "onChainMeanSaving": 10.5
+ },
+ "random": {
+  "tried": 6670,
+  "worstChange": 2.2737367544323206e-13,
+  "allOffChainAtOnce": 2.2737367544323206e-13,
+  "onChainMeanSaving": 9.3
+ },
+ "wilma": {
+  "tried": 6705,
+  "worstChange": 0,
+  "allOffChainAtOnce": 0,
+  "onChainMeanSaving": 8.9
+ },
+ "steffen": {
+  "tried": 8400,
+  "worstChange": 0,
+  "allOffChainAtOnce": 0,
+  "onChainMeanSaving": 4.6
+ }
+}

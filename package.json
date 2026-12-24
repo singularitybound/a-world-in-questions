@@ -8,7 +8,9 @@
     "test": "node --test \"engine/test/*.test.ts\"",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "studio": "remotion studio studio/src/index.ts",
-    "web:build": "node scripts/build-web.ts"
+    "web:build": "node scripts/build-web.ts",
+    "web:boarding": "node scripts/build-boarding.mjs",
+    "studio:boarding": "remotion studio studio/src/ep002c/index.tsx"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.0",
@@ -16,7 +18,8 @@
     "@remotion/cli": "4.0.543",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "remotion": "4.0.543"
+    "remotion": "4.0.543",
+    "three": "0.185.1"
   },
   "devDependencies": {
     "@types/node": "~22.20.0",
