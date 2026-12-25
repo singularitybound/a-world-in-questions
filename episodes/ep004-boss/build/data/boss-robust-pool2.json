@@ -1,0 +1,327 @@
+{
+ "seeds": 25,
+ "cells": {
+  "pool2-redraw": {
+   "effGap": -4.52,
+   "bossBest": 6.69,
+   "bossRandom": 7.21,
+   "stayGood": 7.97,
+   "stayPoor": 13.58,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.23,
+    0.38,
+    0.39
+   ],
+   "dayRandom": [
+    0.33,
+    0.41,
+    0.26
+   ],
+   "bossFlipRho": 0.95
+  },
+  "pool2-keep": {
+   "effGap": 0.01,
+   "bossBest": 6.7,
+   "bossRandom": 7.17,
+   "stayGood": 8.59,
+   "stayPoor": 14.13,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.24,
+    0.38,
+    0.39
+   ],
+   "dayRandom": [
+    0.33,
+    0.4,
+    0.27
+   ],
+   "bossFlipRho": 0.97
+  },
+  "quit10-redraw": {
+   "effGap": -9.96,
+   "bossBest": 6.02,
+   "bossRandom": 7.16,
+   "stayGood": 1.16,
+   "stayPoor": 7.82,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.08,
+    0.39,
+    0.53
+   ],
+   "dayRandom": [
+    0.33,
+    0.4,
+    0.27
+   ],
+   "bossFlipRho": 0.83
+  },
+  "quit10-keep": {
+   "effGap": -0.26,
+   "bossBest": 6.06,
+   "bossRandom": 7.17,
+   "stayGood": 1.19,
+   "stayPoor": 7.74,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.08,
+    0.41,
+    0.51
+   ],
+   "dayRandom": [
+    0.33,
+    0.41,
+    0.27
+   ],
+   "bossFlipRho": 0.83
+  },
+  "quit20-redraw": {
+   "effGap": -8.21,
+   "bossBest": 6.16,
+   "bossRandom": 7.09,
+   "stayGood": 1.03,
+   "stayPoor": 4.05,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.14,
+    0.33,
+    0.53
+   ],
+   "dayRandom": [
+    0.32,
+    0.4,
+    0.28
+   ],
+   "bossFlipRho": 0.86
+  },
+  "quit20-keep": {
+   "effGap": -0.12,
+   "bossBest": 6.19,
+   "bossRandom": 7.12,
+   "stayGood": 1.05,
+   "stayPoor": 4.09,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.13,
+    0.36,
+    0.51
+   ],
+   "dayRandom": [
+    0.33,
+    0.4,
+    0.28
+   ],
+   "bossFlipRho": 0.86
+  },
+  "judge2-redraw": {
+   "effGap": -8.36,
+   "bossBest": 6.21,
+   "bossRandom": 7.21,
+   "stayGood": 3.92,
+   "stayPoor": 19.15,
+   "arrive": [
+    0.31,
+    0.39,
+    0.31
+   ],
+   "dayBest": [
+    0.1,
+    0.42,
+    0.48
+   ],
+   "dayRandom": [
+    0.33,
+    0.41,
+    0.26
+   ],
+   "bossFlipRho": 0.83
+  },
+  "judge2-keep": {
+   "effGap": -0.26,
+   "bossBest": 6.27,
+   "bossRandom": 7.17,
+   "stayGood": 4.47,
+   "stayPoor": 19.21,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.11,
+    0.44,
+    0.45
+   ],
+   "dayRandom": [
+    0.33,
+    0.4,
+    0.27
+   ],
+   "bossFlipRho": 0.84
+  },
+  "judge4-redraw": {
+   "effGap": -5.69,
+   "bossBest": 6.53,
+   "bossRandom": 7.21,
+   "stayGood": 6.21,
+   "stayPoor": 14.63,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.17,
+    0.43,
+    0.4
+   ],
+   "dayRandom": [
+    0.33,
+    0.41,
+    0.26
+   ],
+   "bossFlipRho": 0.87
+  },
+  "judge4-keep": {
+   "effGap": -0.24,
+   "bossBest": 6.55,
+   "bossRandom": 7.17,
+   "stayGood": 6.92,
+   "stayPoor": 15.08,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.18,
+    0.42,
+    0.4
+   ],
+   "dayRandom": [
+    0.33,
+    0.4,
+    0.27
+   ],
+   "bossFlipRho": 0.89
+  },
+  "retire45-redraw": {
+   "effGap": -10.54,
+   "bossBest": 5.94,
+   "bossRandom": 7.15,
+   "stayGood": 1.36,
+   "stayPoor": 14.08,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.05,
+    0.41,
+    0.54
+   ],
+   "dayRandom": [
+    0.32,
+    0.41,
+    0.27
+   ],
+   "bossFlipRho": 0.83
+  },
+  "retire45-keep": {
+   "effGap": -0.29,
+   "bossBest": 6,
+   "bossRandom": 7.16,
+   "stayGood": 1.43,
+   "stayPoor": 14.08,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.05,
+    0.44,
+    0.51
+   ],
+   "dayRandom": [
+    0.32,
+    0.41,
+    0.27
+   ],
+   "bossFlipRho": 0.83
+  },
+  "byFloor-redraw": {
+   "effGap": -10.85,
+   "bossBest": 5.93,
+   "bossRandom": 7.15,
+   "stayGood": 1.78,
+   "stayPoor": 25.29,
+   "arrive": [
+    0.31,
+    0.39,
+    0.31
+   ],
+   "dayBest": [
+    0.04,
+    0.43,
+    0.53
+   ],
+   "dayRandom": [
+    0.32,
+    0.41,
+    0.27
+   ],
+   "bossFlipRho": 0.82
+  },
+  "byFloor-keep": {
+   "effGap": -0.24,
+   "bossBest": 5.99,
+   "bossRandom": 7.18,
+   "stayGood": 1.89,
+   "stayPoor": 25.27,
+   "arrive": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayBest": [
+    0.04,
+    0.46,
+    0.5
+   ],
+   "dayRandom": [
+    0.33,
+    0.41,
+    0.27
+   ],
+   "bossFlipRho": 0.82
+  }
+ }
+}

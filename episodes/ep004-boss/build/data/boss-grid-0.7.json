@@ -1,0 +1,205 @@
+{
+ "seeds": 25,
+ "rows": [
+  {
+   "rho": 0.7,
+   "carry": 0,
+   "effGap": -8.44,
+   "bossBest": 6.89,
+   "bossRandom": 7.27,
+   "bossGap": -0.38,
+   "lowBest": 0.1,
+   "lowRandom": 0.15
+  },
+  {
+   "rho": 0.7,
+   "carry": 0.25,
+   "effGap": -6.52,
+   "bossBest": 6.93,
+   "bossRandom": 7.27,
+   "bossGap": -0.34,
+   "lowBest": 0.1,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.7,
+   "carry": 0.5,
+   "effGap": -3.91,
+   "bossBest": 6.96,
+   "bossRandom": 7.28,
+   "bossGap": -0.32,
+   "lowBest": 0.09,
+   "lowRandom": 0.15
+  },
+  {
+   "rho": 0.7,
+   "carry": 0.75,
+   "effGap": -0.04,
+   "bossBest": 6.97,
+   "bossRandom": 7.24,
+   "bossGap": -0.27,
+   "lowBest": 0.09,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.7,
+   "carry": 1,
+   "effGap": 4.63,
+   "bossBest": 6.98,
+   "bossRandom": 7.26,
+   "bossGap": -0.28,
+   "lowBest": 0.09,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.8,
+   "carry": 0,
+   "effGap": -7.82,
+   "bossBest": 7.11,
+   "bossRandom": 7.28,
+   "bossGap": -0.17,
+   "lowBest": 0.06,
+   "lowRandom": 0.15
+  },
+  {
+   "rho": 0.8,
+   "carry": 0.25,
+   "effGap": -5.96,
+   "bossBest": 7.16,
+   "bossRandom": 7.28,
+   "bossGap": -0.12,
+   "lowBest": 0.05,
+   "lowRandom": 0.15
+  },
+  {
+   "rho": 0.8,
+   "carry": 0.5,
+   "effGap": -3.09,
+   "bossBest": 7.19,
+   "bossRandom": 7.27,
+   "bossGap": -0.08,
+   "lowBest": 0.05,
+   "lowRandom": 0.15
+  },
+  {
+   "rho": 0.8,
+   "carry": 0.75,
+   "effGap": 0.79,
+   "bossBest": 7.2,
+   "bossRandom": 7.26,
+   "bossGap": -0.06,
+   "lowBest": 0.05,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.8,
+   "carry": 1,
+   "effGap": 5.64,
+   "bossBest": 7.2,
+   "bossRandom": 7.25,
+   "bossGap": -0.05,
+   "lowBest": 0.05,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.9,
+   "carry": 0,
+   "effGap": -7,
+   "bossBest": 7.37,
+   "bossRandom": 7.24,
+   "bossGap": 0.13,
+   "lowBest": 0.02,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.9,
+   "carry": 0.25,
+   "effGap": -5.17,
+   "bossBest": 7.42,
+   "bossRandom": 7.26,
+   "bossGap": 0.16,
+   "lowBest": 0.01,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.9,
+   "carry": 0.5,
+   "effGap": -2.28,
+   "bossBest": 7.45,
+   "bossRandom": 7.25,
+   "bossGap": 0.2,
+   "lowBest": 0.01,
+   "lowRandom": 0.16
+  },
+  {
+   "rho": 0.9,
+   "carry": 0.75,
+   "effGap": 1.63,
+   "bossBest": 7.46,
+   "bossRandom": 7.25,
+   "bossGap": 0.21,
+   "lowBest": 0.01,
+   "lowRandom": 0.15
+  },
+  {
+   "rho": 0.9,
+   "carry": 1,
+   "effGap": 6.72,
+   "bossBest": 7.46,
+   "bossRandom": 7.26,
+   "bossGap": 0.2,
+   "lowBest": 0.01,
+   "lowRandom": 0.15
+  },
+  {
+   "rho": 1,
+   "carry": 0,
+   "effGap": -6.02,
+   "bossBest": 7.68,
+   "bossRandom": 7.2,
+   "bossGap": 0.48,
+   "lowBest": 0,
+   "lowRandom": 0.17
+  },
+  {
+   "rho": 1,
+   "carry": 0.25,
+   "effGap": -4.02,
+   "bossBest": 7.73,
+   "bossRandom": 7.21,
+   "bossGap": 0.52,
+   "lowBest": 0,
+   "lowRandom": 0.17
+  },
+  {
+   "rho": 1,
+   "carry": 0.5,
+   "effGap": -1.1,
+   "bossBest": 7.76,
+   "bossRandom": 7.19,
+   "bossGap": 0.57,
+   "lowBest": 0,
+   "lowRandom": 0.17
+  },
+  {
+   "rho": 1,
+   "carry": 0.75,
+   "effGap": 2.82,
+   "bossBest": 7.76,
+   "bossRandom": 7.2,
+   "bossGap": 0.56,
+   "lowBest": 0,
+   "lowRandom": 0.17
+  },
+  {
+   "rho": 1,
+   "carry": 1,
+   "effGap": 7.91,
+   "bossBest": 7.76,
+   "bossRandom": 7.2,
+   "bossGap": 0.56,
+   "lowBest": 0,
+   "lowRandom": 0.17
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "seeds": 50,
+ "cells": {
+  "redraw-best": {
+   "meanYears": 3.23,
+   "allGood": 0,
+   "none": 0.32
+  },
+  "redraw-random": {
+   "meanYears": 13.52,
+   "allGood": 0.01,
+   "none": 0.19
+  },
+  "redraw-worst": {
+   "meanYears": 22.92,
+   "allGood": 0.07,
+   "none": 0.12
+  },
+  "redraw-manage42": {
+   "meanYears": 18.9,
+   "allGood": 0.05,
+   "none": 0.11
+  },
+  "redraw-best-settled": {
+   "meanYears": 1.59,
+   "allGood": 0,
+   "none": 0.5
+  },
+  "redraw-random-settled": {
+   "meanYears": 13.59,
+   "allGood": 0.02,
+   "none": 0.18
+  },
+  "redraw-worst-settled": {
+   "meanYears": 27.31,
+   "allGood": 0.16,
+   "none": 0.07
+  },
+  "redraw-manage42-settled": {
+   "meanYears": 19.46,
+   "allGood": 0.07,
+   "none": 0.09
+  },
+  "keep-best": {
+   "meanYears": 3.53,
+   "allGood": 0,
+   "none": 0.32
+  },
+  "keep-random": {
+   "meanYears": 13.54,
+   "allGood": 0.02,
+   "none": 0.2
+  },
+  "keep-worst": {
+   "meanYears": 22.17,
+   "allGood": 0.08,
+   "none": 0.13
+  },
+  "keep-manage42": {
+   "meanYears": 14.2,
+   "allGood": 0.02,
+   "none": 0.17
+  },
+  "keep-best-settled": {
+   "meanYears": 1.59,
+   "allGood": 0,
+   "none": 0.51
+  },
+  "keep-random-settled": {
+   "meanYears": 13.73,
+   "allGood": 0.01,
+   "none": 0.2
+  },
+  "keep-worst-settled": {
+   "meanYears": 26.03,
+   "allGood": 0.15,
+   "none": 0.09
+  },
+  "keep-manage42-settled": {
+   "meanYears": 13.41,
+   "allGood": 0.02,
+   "none": 0.19
+  },
+  "redraw-five-best": {
+   "meanYears": 8.89,
+   "allGood": 0.01,
+   "none": 0.35
+  },
+  "redraw-five-random": {
+   "meanYears": 13.7,
+   "allGood": 0.04,
+   "none": 0.25
+  },
+  "redraw-five-worst": {
+   "meanYears": 16.8,
+   "allGood": 0.08,
+   "none": 0.25
+  },
+  "redraw-five-manage42": {
+   "meanYears": 22.71,
+   "allGood": 0.13,
+   "none": 0.07
+  },
+  "redraw-five-best-settled": {
+   "meanYears": 6.83,
+   "allGood": 0.01,
+   "none": 0.48
+  },
+  "redraw-five-random-settled": {
+   "meanYears": 13.49,
+   "allGood": 0.03,
+   "none": 0.25
+  },
+  "redraw-five-worst-settled": {
+   "meanYears": 17.05,
+   "allGood": 0.09,
+   "none": 0.28
+  },
+  "redraw-five-manage42-settled": {
+   "meanYears": 25.9,
+   "allGood": 0.21,
+   "none": 0.05
+  },
+  "keep-five-best": {
+   "meanYears": 8.97,
+   "allGood": 0.01,
+   "none": 0.37
+  },
+  "keep-five-random": {
+   "meanYears": 13.57,
+   "allGood": 0.03,
+   "none": 0.25
+  },
+  "keep-five-worst": {
+   "meanYears": 16.35,
+   "allGood": 0.06,
+   "none": 0.26
+  },
+  "keep-five-manage42": {
+   "meanYears": 20.4,
+   "allGood": 0.12,
+   "none": 0.11
+  },
+  "keep-five-best-settled": {
+   "meanYears": 7.4,
+   "allGood": 0.02,
+   "none": 0.47
+  },
+  "keep-five-random-settled": {
+   "meanYears": 14.04,
+   "allGood": 0.04,
+   "none": 0.23
+  },
+  "keep-five-worst-settled": {
+   "meanYears": 16.71,
+   "allGood": 0.1,
+   "none": 0.3
+  },
+  "keep-five-manage42-settled": {
+   "meanYears": 23.63,
+   "allGood": 0.17,
+   "none": 0.06
+  }
+ }
+}

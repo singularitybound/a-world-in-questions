@@ -1,0 +1,18 @@
+{
+ "seeds": 50,
+ "relativeTo": 69.68,
+ "cells": {
+  "together-CS-best": 9.06,
+  "together-CS-worst": -2.08,
+  "together-CS-random": 3.08,
+  "together-PH-best": -8.76,
+  "together-PH-worst": 13.35,
+  "together-PH-random": 2.2,
+  "byFloor-CS-best": 9.06,
+  "byFloor-CS-worst": -3.54,
+  "byFloor-CS-random": 3.01,
+  "byFloor-PH-best": -8.78,
+  "byFloor-PH-worst": 12.57,
+  "byFloor-PH-random": 2.18
+ }
+}

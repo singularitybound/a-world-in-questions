@@ -1,0 +1,101 @@
+{
+ "seeds": 50,
+ "cells": {
+  "redraw-paperStart-best": {
+   "eff": 60.96,
+   "levels": [
+    7.25,
+    6.81,
+    6.26,
+    6.14,
+    5.93,
+    5.87
+   ],
+   "bossFloorIsWorstManagerFloorIn": "23/50"
+  },
+  "redraw-paperStart-random": {
+   "eff": 71.88,
+   "levels": [
+    6.92,
+    7.12,
+    7.17,
+    7.18,
+    7.17,
+    7.25
+   ],
+   "bossFloorIsWorstManagerFloorIn": "2/50"
+  },
+  "redraw-fromRandom-best": {
+   "eff": 60.74,
+   "levels": [
+    6.9,
+    6.88,
+    6.3,
+    6.02,
+    5.94,
+    5.86
+   ],
+   "bossFloorIsWorstManagerFloorIn": "20/50"
+  },
+  "redraw-fromRandom-random": {
+   "eff": 71.93,
+   "levels": [
+    7.08,
+    7.25,
+    7.23,
+    7.1,
+    7.22,
+    7.21
+   ],
+   "bossFloorIsWorstManagerFloorIn": "7/50"
+  },
+  "keep-paperStart-best": {
+   "eff": 71.73,
+   "levels": [
+    9.97,
+    9.83,
+    9.05,
+    7.84,
+    6,
+    5.91
+   ],
+   "bossFloorIsWorstManagerFloorIn": "50/50"
+  },
+  "keep-paperStart-random": {
+   "eff": 72.25,
+   "levels": [
+    7.33,
+    7.38,
+    7.22,
+    7.17,
+    7.21,
+    7.24
+   ],
+   "bossFloorIsWorstManagerFloorIn": "6/50"
+  },
+  "keep-fromRandom-best": {
+   "eff": 71.89,
+   "levels": [
+    9.98,
+    9.84,
+    9.07,
+    7.91,
+    6.01,
+    5.89
+   ],
+   "bossFloorIsWorstManagerFloorIn": "50/50"
+  },
+  "keep-fromRandom-random": {
+   "eff": 72.03,
+   "levels": [
+    7.15,
+    7.29,
+    7.25,
+    7.18,
+    7.21,
+    7.17
+   ],
+   "bossFloorIsWorstManagerFloorIn": "7/50"
+  }
+ }
+}

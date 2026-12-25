@@ -1,0 +1,23 @@
+/** People for the shape comparison: five people per boss (1 / 5 / 25 / 125) against the original building, both with skills that climb with you. Writes studio/src/ep004/span.json:
+ *  five.best / five.random = seats once settled [id, age, score]; ten.two / ten.five = ten years of a building that promotes its best: start = opening seats, ev = every promotion [year, from floor, from seat, to floor, to seat, score after];
+ *  stay = a good boss on the second floor of the five-per-boss building who sits for about 13 years before being taken upstairs: [seat, id, score, age on arrival, years]; offTwo = people taken off the second floor per year, on average.
+ *  The seed is the one among 1–50 closest to the average of all 50. Usage: node scripts/ep004-span.ts (from the repository root) */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { promotion, levelMeans, defaultPromotion as D, skillNow, type Strategy } from '../engine/models/promotion.ts';
+const N = JSON.parse(readFileSync('studio/src/ep004/data.json', 'utf8')).numbers, r1 = (v: number) => Math.round(v * 10) / 10, FIVE = [1, 5, 25, 125], TWO = D.sizes;
+const make = (strategy: Strategy, sizes: number[], seed: number) => { const s = promotion.init({ ...D, sizes, weights: sizes === TWO ? D.weights : [1, .73, .47, .2], transfer: { kind: 'two', rho: 0, carry: 1 }, strategy } as any, seed); for (let y = 0; y < 300; y++) promotion.step(s); return s; };
+const snap = (s: ReturnType<typeof make>) => s.seats.map((r) => r.map((x) => [x.id, x.age, r1(skillNow(x))]));
+const near = (st: Strategy, want: number[]) => Array.from({ length: 50 }, (_, k) => { const s = make(st, FIVE, k + 1), m = levelMeans(s); return { k: k + 1, s, m, d: Math.abs(m[2] - want[2]) * 3 + Math.abs(m[1] - want[1]) }; }).sort((a, b) => a.d - b.d)[0];
+const fb = near('best', N.five.best.levels), fr = near('random', N.five.random.levels), five = { best: snap(fb.s), random: snap(fr.s) };
+console.log('five per boss, promote best', fb.k, fb.m.map(r1), 'lottery', fr.k, fr.m.map(r1));
+// ten years of promotions: seat numbers are those after filling
+const log = (sizes: number[], seed: number, years: number) => { const s = make('best', sizes, seed), start = snap(s), ev: number[][] = [], off: number[] = []; for (let y = 1; y <= years; y++) { const pre = new Map(s.seats.flatMap((r, l) => r.map((x, i) => [x.id, [l, i]] as const))); promotion.step(s); let n = 0; for (const e of s.events) if (e.kind === 'promote') { const a = pre.get(e.id); let to = [-1, -1]; s.seats.forEach((r, l) => r.forEach((x, i) => { if (x.id === e.id) to = [l, i]; })); if (a) ev.push([y, ...a, ...to, r1(e.after)]); if (a && a[0] === sizes.length - 2) n++; } off.push(n); } return { start, ev, off: off.reduce((p, q) => p + q, 0) / years }; };
+const offs = [TWO, FIVE].map((z) => Array.from({ length: 50 }, (_, k) => log(z, k + 1, 60).off)), av = (a: number[]) => a.reduce((p, q) => p + q, 0) / a.length, offTwo = offs.map((a) => Math.round(av(a) * 100) / 100);
+const ten = [TWO, FIVE].map((z, j) => Array.from({ length: 50 }, (_, k) => log(z, k + 1, 10)).sort((a, b) => Math.abs(a.off - offTwo[j]) - Math.abs(b.off - offTwo[j]))[0]);
+console.log('people taken off the second floor per year, on average', offTwo, 'ten years', ten.map(({ ev: e }, j) => [e.length, e.filter((x) => x[1] === (j ? 2 : 4)).length]));
+// is the "people taken off the second floor in ten years" shown on screen typical? Ten years for each of 50 seeds
+{ const q = [TWO, FIVE].map((z) => Array.from({ length: 50 }, (_, k) => log(z, k + 1, 10).off * 10).sort((a, b) => a - b)); console.log('people taken off the second floor in ten years, 50 seeds:', q.map((v) => ({ mean: Math.round(av(v) * 10) / 10, min: v[0], quartiles: [v[12], v[37]], median: (v[24] + v[25]) / 2, max: v[49] }))); }
+// good bosses who sat for about 13 years
+const s = make('best', FIVE, fb.k), since = new Map<number, [number, number, number, number]>(), runs: number[][] = []; for (let y = 1; y <= 80; y++) { const pre = s.seats[2].map((x) => x.id); promotion.step(s); s.seats[2].forEach((x, i) => { if (x.id !== pre[i]) { const o = since.get(pre[i]); if (o && s.events.some((e) => e.id === pre[i] && e.kind === 'promote')) runs.push([o[0], pre[i], o[1], o[2], y - o[3]]); since.set(x.id, [i, r1(skillNow(x)), x.age, y]); } }); }
+const stay = runs.filter((r) => r[2] >= 8 && r[4] >= 12 && r[4] <= 14).slice(0, 8); console.log('candidates', JSON.stringify(stay));
+writeFileSync('studio/src/ep004/span.json', JSON.stringify({ five, ten: { two: { start: ten[0].start, ev: ten[0].ev }, five: { start: ten[1].start, ev: ten[1].ev } }, offTwo, stay: stay[0] }));

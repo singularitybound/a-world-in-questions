@@ -12,7 +12,9 @@
     "web:boarding": "node scripts/build-boarding.mjs",
     "studio:boarding": "remotion studio studio/src/ep002c/index.tsx",
     "web:commons": "node scripts/build-commons.mjs",
-    "studio:commons": "remotion studio studio/src/ep003/index.tsx"
+    "studio:commons": "remotion studio studio/src/ep003/index.tsx",
+    "web:boss": "node scripts/build-boss.mjs",
+    "studio:boss": "remotion studio studio/src/ep004/index.tsx"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.0",

@@ -1,0 +1,751 @@
+[
+{
+"id": "C01",
+"at": "P01",
+"start": 0,
+"dur": 4.995,
+"kind": "NOOK"
+},
+{
+"id": "C02",
+"at": "P02",
+"start": 4.995,
+"dur": 7.06,
+"kind": "NOOK"
+},
+{
+"id": "C03",
+"at": "P02 @kit:2",
+"start": 12.055,
+"dur": 4.205,
+"kind": "NOOK"
+},
+{
+"id": "C04",
+"at": "P03",
+"start": 16.26,
+"dur": 4.9,
+"kind": "NOOK"
+},
+{
+"id": "C05",
+"at": "P03 @pip",
+"start": 21.16,
+"dur": 3.885,
+"kind": "NOOK"
+},
+{
+"id": "C06",
+"at": "P04",
+"start": 25.045,
+"dur": 11.37,
+"kind": "NOOK"
+},
+{
+"id": "C07",
+"at": "P05",
+"start": 36.415,
+"dur": 10.22,
+"kind": "TOWER"
+},
+{
+"id": "C08",
+"at": "P06",
+"start": 46.635,
+"dur": 10.4,
+"kind": "TOWER"
+},
+{
+"id": "C09",
+"at": "P07",
+"start": 57.035,
+"dur": 4.08,
+"kind": "TOWER"
+},
+{
+"id": "C10",
+"at": "P07 @real",
+"start": 61.115,
+"dur": 10.4,
+"kind": "REAL"
+},
+{
+"id": "C11",
+"at": "P08",
+"start": 71.515,
+"dur": 12.14,
+"kind": "DIA"
+},
+{
+"id": "C12",
+"at": "P08 @make",
+"start": 83.655,
+"dur": 3.135,
+"kind": "DIA"
+},
+{
+"id": "C13",
+"at": "P09",
+"start": 86.79,
+"dur": 8.375,
+"kind": "NOOK"
+},
+{
+"id": "C14",
+"at": "P09 @nobody",
+"start": 95.165,
+"dur": 4.69,
+"kind": "TOWER"
+},
+{
+"id": "C15",
+"at": "P10",
+"start": 99.855,
+"dur": 6.1,
+"kind": "NOOK"
+},
+{
+"id": "C16",
+"at": "P10 @even",
+"start": 105.955,
+"dur": 6.1,
+"kind": "NOOK"
+},
+{
+"id": "C17",
+"at": "P11",
+"start": 112.055,
+"dur": 6.3,
+"kind": "TOWER"
+},
+{
+"id": "C18",
+"at": "P11 @flo",
+"start": 118.355,
+"dur": 2.23,
+"kind": "NOOK"
+},
+{
+"id": "C19",
+"at": "P12",
+"start": 120.585,
+"dur": 9.0,
+"kind": "NOOK"
+},
+{
+"id": "C20",
+"at": "P12 @after",
+"start": 129.585,
+"dur": 4.135,
+"kind": "NOOK"
+},
+{
+"id": "C21",
+"at": "P13",
+"start": 133.72,
+"dur": 7.82,
+"kind": "NOOK"
+},
+{
+"id": "C22",
+"at": "P13 @you",
+"start": 141.54,
+"dur": 2.12,
+"kind": "NOOK"
+},
+{
+"id": "C23",
+"at": "P14",
+"start": 143.66,
+"dur": 4.86,
+"kind": "NOOK"
+},
+{
+"id": "C24",
+"at": "P14 @but",
+"start": 148.52,
+"dur": 7.88,
+"kind": "NOOK"
+},
+{
+"id": "C25",
+"at": "P15",
+"start": 156.4,
+"dur": 5.54,
+"kind": "NOOK"
+},
+{
+"id": "C26",
+"at": "P15 @and",
+"start": 161.94,
+"dur": 7.33,
+"kind": "NOOK"
+},
+{
+"id": "C27",
+"at": "P16",
+"start": 169.27,
+"dur": 9.32,
+"kind": "NOOK"
+},
+{
+"id": "C28",
+"at": "P16 @then",
+"start": 178.59,
+"dur": 2.15,
+"kind": "NOOK"
+},
+{
+"id": "C29",
+"at": "P17",
+"start": 180.74,
+"dur": 2.58,
+"kind": "NOOK"
+},
+{
+"id": "C30",
+"at": "P17 @two",
+"start": 183.32,
+"dur": 7.23,
+"kind": "DIA"
+},
+{
+"id": "C31",
+"at": "P18",
+"start": 190.55,
+"dur": 7.36,
+"kind": "TOWER"
+},
+{
+"id": "C32",
+"at": "P18 @here",
+"start": 197.91,
+"dur": 3.79,
+"kind": "TOWER"
+},
+{
+"id": "C33",
+"at": "P19",
+"start": 201.7,
+"dur": 9.44,
+"kind": "TOWER"
+},
+{
+"id": "C34",
+"at": "P19 @answer",
+"start": 211.14,
+"dur": 6.68,
+"kind": "TOWER"
+},
+{
+"id": "C35",
+"at": "P20",
+"start": 217.82,
+"dur": 8.16,
+"kind": "TOWER"
+},
+{
+"id": "C36",
+"at": "P20 @satirical",
+"start": 225.98,
+"dur": 5.47,
+"kind": "DIA"
+},
+{
+"id": "C37",
+"at": "P21",
+"start": 231.45,
+"dur": 6.74,
+"kind": "TOWER"
+},
+{
+"id": "C38",
+"at": "P21 @spoon",
+"start": 238.19,
+"dur": 8.745,
+"kind": "TOWER"
+},
+{
+"id": "C39",
+"at": "P22",
+"start": 246.935,
+"dur": 5.96,
+"kind": "NOOK"
+},
+{
+"id": "C40",
+"at": "P22 @then",
+"start": 252.895,
+"dur": 8.63,
+"kind": "NOOK"
+},
+{
+"id": "C41",
+"at": "P23",
+"start": 261.525,
+"dur": 6.795,
+"kind": "TOWER"
+},
+{
+"id": "C42",
+"at": "P23 @but",
+"start": 268.32,
+"dur": 3.98,
+"kind": "TOWER"
+},
+{
+"id": "C43",
+"at": "P24",
+"start": 272.3,
+"dur": 13.33,
+"kind": "TOWER"
+},
+{
+"id": "C44",
+"at": "P25",
+"start": 285.63,
+"dur": 8.175,
+"kind": "DIA"
+},
+{
+"id": "C45",
+"at": "P26",
+"start": 293.805,
+"dur": 7.555,
+"kind": "TOWER"
+},
+{
+"id": "C46",
+"at": "P27",
+"start": 301.36,
+"dur": 11.54,
+"kind": "TOWER"
+},
+{
+"id": "C47",
+"at": "P28",
+"start": 312.9,
+"dur": 10.66,
+"kind": "TOWER"
+},
+{
+"id": "C48",
+"at": "P28 @average",
+"start": 323.56,
+"dur": 4.28,
+"kind": "TOWER"
+},
+{
+"id": "C49",
+"at": "P29",
+"start": 327.84,
+"dur": 7.09,
+"kind": "TOWER"
+},
+{
+"id": "C50",
+"at": "P29 @average",
+"start": 334.93,
+"dur": 3.37,
+"kind": "TOWER"
+},
+{
+"id": "C51",
+"at": "P30",
+"start": 338.3,
+"dur": 3.1,
+"kind": "DIA"
+},
+{
+"id": "C52",
+"at": "P30 @now",
+"start": 341.4,
+"dur": 8.865,
+"kind": "DIA"
+},
+{
+"id": "C53",
+"at": "P31",
+"start": 350.265,
+"dur": 9.34,
+"kind": "REAL"
+},
+{
+"id": "C54",
+"at": "P31 @economist",
+"start": 359.605,
+"dur": 4.005,
+"kind": "REAL"
+},
+{
+"id": "C55",
+"at": "P32",
+"start": 363.61,
+"dur": 6.955,
+"kind": "TOWER"
+},
+{
+"id": "C56",
+"at": "P33",
+"start": 370.565,
+"dur": 5.93,
+"kind": "NOOK"
+},
+{
+"id": "C57",
+"at": "P33 @year",
+"start": 376.495,
+"dur": 6.0,
+"kind": "NOOK"
+},
+{
+"id": "C58",
+"at": "P34",
+"start": 382.495,
+"dur": 9.225,
+"kind": "NOOK"
+},
+{
+"id": "C59",
+"at": "P35",
+"start": 391.72,
+"dur": 8.48,
+"kind": "DIA"
+},
+{
+"id": "C60",
+"at": "P35 @who",
+"start": 400.2,
+"dur": 3.435,
+"kind": "TOWER"
+},
+{
+"id": "C61",
+"at": "P36",
+"start": 403.635,
+"dur": 14.485,
+"kind": "TOWER"
+},
+{
+"id": "C62",
+"at": "P37",
+"start": 418.12,
+"dur": 9.105,
+"kind": "TOWER"
+},
+{
+"id": "C63",
+"at": "P38",
+"start": 427.225,
+"dur": 3.66,
+"kind": "TOWER"
+},
+{
+"id": "C64",
+"at": "P38 @hat",
+"start": 430.885,
+"dur": 10.405,
+"kind": "NOOK"
+},
+{
+"id": "C65",
+"at": "P39",
+"start": 441.29,
+"dur": 12.315,
+"kind": "TOWER"
+},
+{
+"id": "C66",
+"at": "P40",
+"start": 453.605,
+"dur": 8.22,
+"kind": "TOWER"
+},
+{
+"id": "C67",
+"at": "P40 @rebuild",
+"start": 461.825,
+"dur": 3.605,
+"kind": "TOWER"
+},
+{
+"id": "C68",
+"at": "P41",
+"start": 465.43,
+"dur": 8.4,
+"kind": "TOWER"
+},
+{
+"id": "C69",
+"at": "P42",
+"start": 473.83,
+"dur": 7.2,
+"kind": "TOWER"
+},
+{
+"id": "C70",
+"at": "P42 @every",
+"start": 481.03,
+"dur": 6.395,
+"kind": "TOWER"
+},
+{
+"id": "C71",
+"at": "P43",
+"start": 487.425,
+"dur": 5.38,
+"kind": "DIA"
+},
+{
+"id": "C72",
+"at": "P43 @so",
+"start": 492.805,
+"dur": 7.39,
+"kind": "NOOK"
+},
+{
+"id": "C73",
+"at": "P44",
+"start": 500.195,
+"dur": 8.195,
+"kind": "REAL"
+},
+{
+"id": "C74",
+"at": "P45",
+"start": 508.39,
+"dur": 12.17,
+"kind": "REAL"
+},
+{
+"id": "C75",
+"at": "P46",
+"start": 520.56,
+"dur": 7.47,
+"kind": "REAL"
+},
+{
+"id": "C76",
+"at": "P47",
+"start": 528.03,
+"dur": 8.43,
+"kind": "REAL"
+},
+{
+"id": "C77",
+"at": "P48",
+"start": 536.46,
+"dur": 11.56,
+"kind": "REAL"
+},
+{
+"id": "C78",
+"at": "P48 @chair:3",
+"start": 548.02,
+"dur": 3.47,
+"kind": "NOOK"
+},
+{
+"id": "C79",
+"at": "P49",
+"start": 551.49,
+"dur": 10.6,
+"kind": "NOOK"
+},
+{
+"id": "C80",
+"at": "P50",
+"start": 562.09,
+"dur": 9.58,
+"kind": "NOOK"
+},
+{
+"id": "C81",
+"at": "P50 @chair:2",
+"start": 571.67,
+"dur": 4.955,
+"kind": "TOWER"
+},
+{
+"id": "C82",
+"at": "P51",
+"start": 576.625,
+"dur": 5.69,
+"kind": "NOOK"
+},
+{
+"id": "C83",
+"at": "P52",
+"start": 582.315,
+"dur": 7.04,
+"kind": "NOOK"
+},
+{
+"id": "C84",
+"at": "P52 @only",
+"start": 589.355,
+"dur": 9.995,
+"kind": "NOOK"
+},
+{
+"id": "C85",
+"at": "P53",
+"start": 599.35,
+"dur": 4.64,
+"kind": "NOOK"
+},
+{
+"id": "C86",
+"at": "P53 @mabel:2",
+"start": 603.99,
+"dur": 6.085,
+"kind": "NOOK"
+},
+{
+"id": "C87",
+"at": "P54",
+"start": 610.075,
+"dur": 6.45,
+"kind": "NOOK"
+},
+{
+"id": "C88",
+"at": "P55",
+"start": 616.525,
+"dur": 6.42,
+"kind": "NOOK"
+},
+{
+"id": "C89",
+"at": "P55 @one",
+"start": 622.945,
+"dur": 4.87,
+"kind": "NOOK"
+},
+{
+"id": "C90",
+"at": "P56",
+"start": 627.815,
+"dur": 5.88,
+"kind": "NOOK"
+},
+{
+"id": "C91",
+"at": "P56 @somebody",
+"start": 633.695,
+"dur": 6.04,
+"kind": "NOOK"
+},
+{
+"id": "C92",
+"at": "P57",
+"start": 639.735,
+"dur": 4.075,
+"kind": "NOOK"
+},
+{
+"id": "C93",
+"at": "P58",
+"start": 643.81,
+"dur": 7.94,
+"kind": "NOOK"
+},
+{
+"id": "C94",
+"at": "P58 @five",
+"start": 651.75,
+"dur": 3.41,
+"kind": "NOOK"
+},
+{
+"id": "C95",
+"at": "P59",
+"start": 655.16,
+"dur": 9.17,
+"kind": "DIA"
+},
+{
+"id": "C96",
+"at": "P60",
+"start": 664.33,
+"dur": 8.635,
+"kind": "DIA"
+},
+{
+"id": "C97",
+"at": "P60 @now",
+"start": 672.965,
+"dur": 5.835,
+"kind": "DIA"
+},
+{
+"id": "C98",
+"at": "P60 @spoon",
+"start": 678.8,
+"dur": 4.32,
+"kind": "TOWER"
+},
+{
+"id": "C99",
+"at": "P61",
+"start": 683.12,
+"dur": 11.715,
+"kind": "DIA"
+},
+{
+"id": "C100",
+"at": "P62",
+"start": 694.835,
+"dur": 11.205,
+"kind": "NOOK"
+},
+{
+"id": "C101",
+"at": "P63",
+"start": 706.04,
+"dur": 6.435,
+"kind": "NOOK"
+},
+{
+"id": "C102",
+"at": "P64",
+"start": 712.475,
+"dur": 10.7,
+"kind": "DIA"
+},
+{
+"id": "C103",
+"at": "P64 @almost",
+"start": 723.175,
+"dur": 4.655,
+"kind": "DIA"
+},
+{
+"id": "C104",
+"at": "P65",
+"start": 727.83,
+"dur": 7.88,
+"kind": "REC"
+},
+{
+"id": "C105",
+"at": "P66",
+"start": 735.71,
+"dur": 10.135,
+"kind": "NOOK"
+},
+{
+"id": "C106",
+"at": "P67",
+"start": 745.845,
+"dur": 11.51,
+"kind": "NOOK"
+},
+{
+"id": "C107",
+"at": "END",
+"start": 757.355,
+"dur": 11.2,
+"kind": "NOOK"
+}
+]

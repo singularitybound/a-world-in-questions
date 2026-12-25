@@ -1,0 +1,686 @@
+{
+ "seeds": 50,
+ "cells": {
+  "redraw-best": {
+   "eff": 60.92,
+   "effLo": 59.9,
+   "effHi": 62.03,
+   "boss": 5.92,
+   "bossLo": 5.83,
+   "bossHi": 6.07,
+   "levels": [
+    7.21,
+    6.85,
+    6.37,
+    6.07,
+    5.92,
+    5.85
+   ],
+   "bossBelow55": 0.35,
+   "arriveShare": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayShare": [
+    0.04,
+    0.43,
+    0.54
+   ],
+   "newBoss": 6.94,
+   "newBossBefore": 8.36,
+   "newAnyFloor": 6.94,
+   "stay": {
+    "good": {
+     "people": 12974,
+     "years": 1.82,
+     "left": {
+      "promote": 12922,
+      "retire": 52
+     }
+    },
+    "mid": {
+     "people": 16185,
+     "years": 16.08,
+     "left": {
+      "promote": 9846,
+      "retire": 6339
+     }
+    },
+    "poor": {
+     "people": 13020,
+     "years": 25.11,
+     "left": {
+      "fire": 2773,
+      "retire": 10246,
+      "promote": 1
+     }
+    }
+   }
+  },
+  "redraw-random": {
+   "eff": 71.8,
+   "effLo": 71.2,
+   "effHi": 72.45,
+   "boss": 7.19,
+   "bossLo": 7.06,
+   "bossHi": 7.29,
+   "levels": [
+    7.11,
+    7.17,
+    7.16,
+    7.17,
+    7.19,
+    7.2
+   ],
+   "bossBelow55": 0.18,
+   "arriveShare": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayShare": [
+    0.33,
+    0.41,
+    0.26
+   ],
+   "newBoss": 6.94,
+   "newBossBefore": 7.21,
+   "newAnyFloor": 6.94,
+   "stay": {
+    "good": {
+     "people": 18150,
+     "years": 11.05,
+     "left": {
+      "retire": 5387,
+      "promote": 12763
+     }
+    },
+    "mid": {
+     "people": 22731,
+     "years": 10.93,
+     "left": {
+      "promote": 16094,
+      "retire": 6637
+     }
+    },
+    "poor": {
+     "people": 18349,
+     "years": 8.78,
+     "left": {
+      "fire": 3813,
+      "promote": 10296,
+      "retire": 4240
+     }
+    }
+   }
+  },
+  "redraw-worst": {
+   "eff": 82.93,
+   "effLo": 82.15,
+   "effHi": 84.01,
+   "boss": 8.45,
+   "bossLo": 8.35,
+   "bossHi": 8.56,
+   "levels": [
+    7.33,
+    7.5,
+    8,
+    8.32,
+    8.45,
+    8.55
+   ],
+   "bossBelow55": 0.02,
+   "arriveShare": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayShare": [
+    0.66,
+    0.31,
+    0.03
+   ],
+   "newBoss": 6.93,
+   "newBossBefore": 6.06,
+   "newAnyFloor": 6.94,
+   "stay": {
+    "good": {
+     "people": 12794,
+     "years": 31.5,
+     "left": {
+      "retire": 12758,
+      "promote": 36
+     }
+    },
+    "mid": {
+     "people": 16204,
+     "years": 11.71,
+     "left": {
+      "promote": 12250,
+      "retire": 3954
+     }
+    },
+    "poor": {
+     "people": 13110,
+     "years": 1.48,
+     "left": {
+      "promote": 10244,
+      "fire": 2837,
+      "retire": 29
+     }
+    }
+   }
+  },
+  "keep-best": {
+   "eff": 71.59,
+   "effLo": 70.79,
+   "effHi": 72.59,
+   "boss": 5.98,
+   "bossLo": 5.89,
+   "bossHi": 6.1,
+   "levels": [
+    9.99,
+    9.83,
+    9.03,
+    7.85,
+    5.98,
+    5.88
+   ],
+   "bossBelow55": 0.33,
+   "arriveShare": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayShare": [
+    0.04,
+    0.45,
+    0.51
+   ],
+   "newBoss": 6.94,
+   "newBossBefore": 8.39,
+   "newAnyFloor": 7.85,
+   "stay": {
+    "good": {
+     "people": 12268,
+     "years": 1.93,
+     "left": {
+      "promote": 12221,
+      "retire": 47
+     }
+    },
+    "mid": {
+     "people": 15327,
+     "years": 18.18,
+     "left": {
+      "retire": 7089,
+      "promote": 8238
+     }
+    },
+    "poor": {
+     "people": 12344,
+     "years": 25.06,
+     "left": {
+      "fire": 2625,
+      "retire": 9719
+     }
+    }
+   }
+  },
+  "keep-random": {
+   "eff": 71.89,
+   "effLo": 71.29,
+   "effHi": 72.47,
+   "boss": 7.17,
+   "bossLo": 7.04,
+   "bossHi": 7.31,
+   "levels": [
+    7.22,
+    7.19,
+    7.21,
+    7.2,
+    7.17,
+    7.19
+   ],
+   "bossBelow55": 0.18,
+   "arriveShare": [
+    0.31,
+    0.38,
+    0.31
+   ],
+   "dayShare": [
+    0.32,
+    0.41,
+    0.27
+   ],
+   "newBoss": 6.93,
+   "newBossBefore": 7.21,
+   "newAnyFloor": 7.08,
+   "stay": {
+    "good": {
+     "people": 17381,
+     "years": 11.4,
+     "left": {
+      "promote": 11822,
+      "retire": 5559
+     }
+    },
+    "mid": {
+     "people": 21861,
+     "years": 11.37,
+     "left": {
+      "promote": 14782,
+      "retire": 7079
+     }
+    },
+    "poor": {
+     "people": 17800,
+     "years": 9.22,
+     "left": {
+      "retire": 4599,
+      "fire": 3766,
+      "promote": 9435
+     }
+    }
+   }
+  },
+  "keep-worst": {
+   "eff": 72.34,
+   "effLo": 71.69,
+   "effHi": 73.22,
+   "boss": 8.39,
+   "bossLo": 8.27,
+   "bossHi": 8.5,
+   "levels": [
+    4.28,
+    4.68,
+    5.44,
+    6.49,
+    8.39,
+    8.51
+   ],
+   "bossBelow55": 0.02,
+   "arriveShare": [
+    0.3,
+    0.38,
+    0.31
+   ],
+   "dayShare": [
+    0.62,
+    0.34,
+    0.03
+   ],
+   "newBoss": 6.93,
+   "newBossBefore": 6.02,
+   "newAnyFloor": 6.28,
+   "stay": {
+    "good": {
+     "people": 12139,
+     "years": 31.51,
+     "left": {
+      "retire": 12136,
+      "promote": 3
+     }
+    },
+    "mid": {
+     "people": 15451,
+     "years": 13.63,
+     "left": {
+      "promote": 10644,
+      "retire": 4807
+     }
+    },
+    "poor": {
+     "people": 12489,
+     "years": 1.56,
+     "left": {
+      "promote": 9745,
+      "fire": 2705,
+      "retire": 39
+     }
+    }
+   }
+  },
+  "redraw-manage42": {
+   "eff": 76.1,
+   "effLo": 75.67,
+   "effHi": 76.78,
+   "boss": 7.78,
+   "bossLo": 7.65,
+   "bossHi": 7.93,
+   "levels": [
+    7.8,
+    7.76,
+    7.75,
+    7.77,
+    7.78,
+    7.19
+   ],
+   "bossBelow55": 0.08,
+   "arriveShare": [
+    0.41,
+    0.42,
+    0.16
+   ],
+   "dayShare": [
+    0.46,
+    0.41,
+    0.13
+   ],
+   "newBoss": 7.59,
+   "newBossBefore": 7.21,
+   "newAnyFloor": 7.6,
+   "stay": {
+    "good": {
+     "people": 20765,
+     "years": 13.52,
+     "left": {
+      "promote": 14860,
+      "retire": 5905
+     }
+    },
+    "mid": {
+     "people": 21079,
+     "years": 11.78,
+     "left": {
+      "promote": 13348,
+      "retire": 7731
+     }
+    },
+    "poor": {
+     "people": 8236,
+     "years": 9.92,
+     "left": {
+      "promote": 4391,
+      "retire": 3169,
+      "fire": 676
+     }
+    }
+   }
+  },
+  "keep-manage42": {
+   "eff": 78.27,
+   "effLo": 77.5,
+   "effHi": 79.03,
+   "boss": 7.28,
+   "bossLo": 7.12,
+   "bossHi": 7.44,
+   "levels": [
+    9.45,
+    9.21,
+    8.75,
+    8.1,
+    7.28,
+    7.18
+   ],
+   "bossBelow55": 0.12,
+   "arriveShare": [
+    0.41,
+    0.42,
+    0.16
+   ],
+   "dayShare": [
+    0.31,
+    0.48,
+    0.2
+   ],
+   "newBoss": 7.6,
+   "newBossBefore": 7.21,
+   "newAnyFloor": 8.11,
+   "stay": {
+    "good": {
+     "people": 20617,
+     "years": 9.32,
+     "left": {
+      "promote": 18241,
+      "retire": 2376
+     }
+    },
+    "mid": {
+     "people": 21045,
+     "years": 14.07,
+     "left": {
+      "retire": 9708,
+      "promote": 11337
+     }
+    },
+    "poor": {
+     "people": 8058,
+     "years": 15.2,
+     "left": {
+      "fire": 634,
+      "retire": 5716,
+      "promote": 1708
+     }
+    }
+   }
+  },
+  "keep-rho0.3-best": {
+   "eff": 74.04,
+   "effLo": 72.98,
+   "effHi": 74.89,
+   "boss": 6.34,
+   "bossLo": 6.26,
+   "bossHi": 6.43,
+   "levels": [
+    10,
+    9.94,
+    9.37,
+    8.24,
+    6.34,
+    5.9
+   ],
+   "bossBelow55": 0.24,
+   "arriveShare": [
+    0.39,
+    0.39,
+    0.23
+   ],
+   "dayShare": [
+    0.06,
+    0.57,
+    0.38
+   ],
+   "newBoss": 7.37,
+   "newBossBefore": 8.41,
+   "newAnyFloor": 8.21,
+   "stay": {
+    "good": {
+     "people": 15068,
+     "years": 2.38,
+     "left": {
+      "promote": 15002,
+      "retire": 66
+     }
+    },
+    "mid": {
+     "people": 14938,
+     "years": 23.19,
+     "left": {
+      "retire": 9709,
+      "promote": 5229
+     }
+    },
+    "poor": {
+     "people": 8776,
+     "years": 26.14,
+     "left": {
+      "fire": 1414,
+      "retire": 7362
+     }
+    }
+   }
+  },
+  "keep-rho0.3-random": {
+   "eff": 72.3,
+   "effLo": 71.44,
+   "effHi": 73.39,
+   "boss": 7.23,
+   "bossLo": 7.09,
+   "bossHi": 7.34,
+   "levels": [
+    7.32,
+    7.26,
+    7.24,
+    7.26,
+    7.23,
+    7.19
+   ],
+   "bossBelow55": 0.17,
+   "arriveShare": [
+    0.32,
+    0.39,
+    0.29
+   ],
+   "dayShare": [
+    0.33,
+    0.41,
+    0.25
+   ],
+   "newBoss": 7.01,
+   "newBossBefore": 7.21,
+   "newAnyFloor": 7.14,
+   "stay": {
+    "good": {
+     "people": 17941,
+     "years": 11.33,
+     "left": {
+      "promote": 12173,
+      "retire": 5768
+     }
+    },
+    "mid": {
+     "people": 22074,
+     "years": 11.48,
+     "left": {
+      "retire": 7129,
+      "promote": 14945
+     }
+    },
+    "poor": {
+     "people": 16638,
+     "years": 9.28,
+     "left": {
+      "fire": 3345,
+      "promote": 8935,
+      "retire": 4358
+     }
+    }
+   }
+  },
+  "keep-rho0.6-best": {
+   "eff": 76.49,
+   "effLo": 75.44,
+   "effHi": 77.26,
+   "boss": 6.8,
+   "bossLo": 6.64,
+   "bossHi": 6.92,
+   "levels": [
+    10,
+    9.98,
+    9.6,
+    8.6,
+    6.8,
+    5.91
+   ],
+   "bossBelow55": 0.13,
+   "arriveShare": [
+    0.48,
+    0.39,
+    0.14
+   ],
+   "dayShare": [
+    0.1,
+    0.67,
+    0.23
+   ],
+   "newBoss": 7.81,
+   "newBossBefore": 8.43,
+   "newAnyFloor": 8.55,
+   "stay": {
+    "good": {
+     "people": 18167,
+     "years": 3.48,
+     "left": {
+      "promote": 17892,
+      "retire": 275
+     }
+    },
+    "mid": {
+     "people": 14587,
+     "years": 27.95,
+     "left": {
+      "retire": 12418,
+      "promote": 2169
+     }
+    },
+    "poor": {
+     "people": 5166,
+     "years": 27.31,
+     "left": {
+      "fire": 436,
+      "retire": 4730
+     }
+    }
+   }
+  },
+  "keep-rho0.6-random": {
+   "eff": 72.53,
+   "effLo": 71.72,
+   "effHi": 73.3,
+   "boss": 7.27,
+   "bossLo": 7.16,
+   "bossHi": 7.46,
+   "levels": [
+    7.28,
+    7.25,
+    7.27,
+    7.29,
+    7.27,
+    7.19
+   ],
+   "bossBelow55": 0.16,
+   "arriveShare": [
+    0.33,
+    0.4,
+    0.28
+   ],
+   "dayShare": [
+    0.34,
+    0.42,
+    0.24
+   ],
+   "newBoss": 7.09,
+   "newBossBefore": 7.21,
+   "newAnyFloor": 7.19,
+   "stay": {
+    "good": {
+     "people": 18398,
+     "years": 11.37,
+     "left": {
+      "retire": 6033,
+      "promote": 12365
+     }
+    },
+    "mid": {
+     "people": 22272,
+     "years": 11.43,
+     "left": {
+      "promote": 14993,
+      "retire": 7279
+     }
+    },
+    "poor": {
+     "people": 15475,
+     "years": 9.51,
+     "left": {
+      "fire": 2685,
+      "promote": 8633,
+      "retire": 4157
+     }
+    }
+   }
+  }
+ }
+}

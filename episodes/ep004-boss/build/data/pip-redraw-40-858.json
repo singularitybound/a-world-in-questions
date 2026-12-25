@@ -1,0 +1,680 @@
+{
+ "best": {
+  "age": 60,
+  "my": 6.9,
+  "end": "retire",
+  "year": 41,
+  "bosses": [
+   {
+    "id": 665,
+    "score": 10,
+    "from": 0,
+    "to": 2,
+    "left": "promote",
+    "next": 9.8
+   },
+   {
+    "id": 861,
+    "score": 7.4,
+    "from": 2,
+    "to": 11,
+    "left": "promote",
+    "next": 4.9
+   },
+   {
+    "id": 900,
+    "score": 8,
+    "from": 11,
+    "to": 12,
+    "left": "promote",
+    "next": 3.9
+   },
+   {
+    "id": 903,
+    "score": 5.2,
+    "from": 12,
+    "to": 41,
+    "left": "pip"
+   }
+  ],
+  "eff": 61.1,
+  "floor": {
+   "0": {
+    "good": 11,
+    "mid": 15,
+    "poor": 15,
+    "mean": 6.9,
+    "eff": 71.6
+   },
+   "5": {
+    "good": 1,
+    "mid": 25,
+    "poor": 15,
+    "mean": 6.2,
+    "eff": 65.3
+   },
+   "10": {
+    "good": 0,
+    "mid": 24,
+    "poor": 17,
+    "mean": 5.9,
+    "eff": 63
+   },
+   "20": {
+    "good": 1,
+    "mid": 19,
+    "poor": 21,
+    "mean": 5.8,
+    "eff": 60.2
+   },
+   "30": {
+    "good": 3,
+    "mid": 18,
+    "poor": 20,
+    "mean": 6,
+    "eff": 61.1
+   },
+   "40": {
+    "good": 2,
+    "mid": 20,
+    "poor": 19,
+    "mean": 6,
+    "eff": 61.1
+   }
+  },
+  "log": [
+   {
+    "y": 2,
+    "kind": "promote",
+    "id": 665,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 13,
+    "before": 10,
+    "after": 9.8
+   },
+   {
+    "y": 2,
+    "kind": "promote",
+    "id": 861,
+    "from": 5,
+    "fromSeat": 80,
+    "to": 4,
+    "toSeat": 29,
+    "before": 9.4,
+    "after": 7.4
+   },
+   {
+    "y": 3,
+    "kind": "retire",
+    "id": 665,
+    "level": 3,
+    "seat": 13
+   },
+   {
+    "y": 9,
+    "kind": "hire",
+    "id": 900,
+    "level": 5,
+    "seat": 58
+   },
+   {
+    "y": 11,
+    "kind": "promote",
+    "id": 861,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 11,
+    "before": 7.4,
+    "after": 4.9
+   },
+   {
+    "y": 11,
+    "kind": "promote",
+    "id": 900,
+    "from": 5,
+    "fromSeat": 58,
+    "to": 4,
+    "toSeat": 29,
+    "before": 8.7,
+    "after": 8
+   },
+   {
+    "y": 11,
+    "kind": "hire",
+    "id": 903,
+    "level": 5,
+    "seat": 58
+   },
+   {
+    "y": 12,
+    "kind": "promote",
+    "id": 900,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 17,
+    "before": 8,
+    "after": 3.9
+   },
+   {
+    "y": 12,
+    "kind": "promote",
+    "id": 903,
+    "from": 5,
+    "fromSeat": 58,
+    "to": 4,
+    "toSeat": 29,
+    "before": 10,
+    "after": 5.2
+   },
+   {
+    "y": 13,
+    "kind": "fire",
+    "id": 900,
+    "level": 3,
+    "seat": 17
+   },
+   {
+    "y": 30,
+    "kind": "retire",
+    "id": 861,
+    "level": 3,
+    "seat": 11
+   },
+   {
+    "y": 43,
+    "kind": "retire",
+    "id": 903,
+    "level": 4,
+    "seat": 29
+   }
+  ]
+ },
+ "random": {
+  "age": 54,
+  "my": 6.9,
+  "end": "promote",
+  "year": 35,
+  "bosses": [
+   {
+    "id": 665,
+    "score": 10,
+    "from": 0,
+    "to": 2,
+    "left": "promote",
+    "next": 9.8
+   },
+   {
+    "id": 809,
+    "score": 7.4,
+    "from": 2,
+    "to": 3,
+    "left": "promote",
+    "next": 5.6
+   },
+   {
+    "id": 787,
+    "score": 5.1,
+    "from": 3,
+    "to": 23,
+    "left": "retire"
+   },
+   {
+    "id": 851,
+    "score": 2.8,
+    "from": 23,
+    "to": 24,
+    "left": "fire"
+   },
+   {
+    "id": 930,
+    "score": 10,
+    "from": 24,
+    "to": 27,
+    "left": "promote",
+    "next": 7.8
+   },
+   {
+    "id": 920,
+    "score": 1.2,
+    "from": 27,
+    "to": 28,
+    "left": "fire"
+   },
+   {
+    "id": 976,
+    "score": 7.9,
+    "from": 28,
+    "to": 31,
+    "left": "promote",
+    "next": 7.5
+   },
+   {
+    "id": 1014,
+    "score": 6.3,
+    "from": 31,
+    "to": 35,
+    "left": "pip"
+   }
+  ],
+  "eff": 70.2,
+  "floor": {
+   "0": {
+    "good": 11,
+    "mid": 15,
+    "poor": 15,
+    "mean": 6.9,
+    "eff": 71.6
+   },
+   "5": {
+    "good": 8,
+    "mid": 21,
+    "poor": 12,
+    "mean": 6.8,
+    "eff": 69.5
+   },
+   "10": {
+    "good": 8,
+    "mid": 23,
+    "poor": 10,
+    "mean": 6.9,
+    "eff": 69.4
+   },
+   "20": {
+    "good": 12,
+    "mid": 23,
+    "poor": 6,
+    "mean": 7.4,
+    "eff": 71.6
+   },
+   "30": {
+    "good": 10,
+    "mid": 18,
+    "poor": 13,
+    "mean": 6.8,
+    "eff": 70.5
+   },
+   "40": {
+    "good": 12,
+    "mid": 14,
+    "poor": 15,
+    "mean": 6.7,
+    "eff": 70.9
+   }
+  },
+  "log": [
+   {
+    "y": 2,
+    "kind": "promote",
+    "id": 665,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 10,
+    "before": 10,
+    "after": 9.8
+   },
+   {
+    "y": 2,
+    "kind": "promote",
+    "id": 809,
+    "from": 5,
+    "fromSeat": 28,
+    "to": 4,
+    "toSeat": 29,
+    "before": 7.3,
+    "after": 7.4
+   },
+   {
+    "y": 3,
+    "kind": "retire",
+    "id": 665,
+    "level": 3,
+    "seat": 10
+   },
+   {
+    "y": 3,
+    "kind": "promote",
+    "id": 809,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 10,
+    "before": 7.4,
+    "after": 5.6
+   },
+   {
+    "y": 3,
+    "kind": "promote",
+    "id": 787,
+    "from": 5,
+    "fromSeat": 76,
+    "to": 4,
+    "toSeat": 29,
+    "before": 5.8,
+    "after": 5.1
+   },
+   {
+    "y": 15,
+    "kind": "hire",
+    "id": 920,
+    "level": 5,
+    "seat": 74
+   },
+   {
+    "y": 18,
+    "kind": "hire",
+    "id": 930,
+    "level": 5,
+    "seat": 20
+   },
+   {
+    "y": 23,
+    "kind": "retire",
+    "id": 787,
+    "level": 4,
+    "seat": 29
+   },
+   {
+    "y": 23,
+    "kind": "promote",
+    "id": 809,
+    "from": 3,
+    "fromSeat": 10,
+    "to": 2,
+    "toSeat": 1,
+    "before": 5.6,
+    "after": 8.6
+   },
+   {
+    "y": 23,
+    "kind": "promote",
+    "id": 851,
+    "from": 5,
+    "fromSeat": 8,
+    "to": 4,
+    "toSeat": 29,
+    "before": 8,
+    "after": 2.8
+   },
+   {
+    "y": 24,
+    "kind": "fire",
+    "id": 851,
+    "level": 4,
+    "seat": 29
+   },
+   {
+    "y": 24,
+    "kind": "promote",
+    "id": 930,
+    "from": 5,
+    "fromSeat": 20,
+    "to": 4,
+    "toSeat": 29,
+    "before": 7.6,
+    "after": 10
+   },
+   {
+    "y": 26,
+    "kind": "promote",
+    "id": 809,
+    "from": 2,
+    "fromSeat": 1,
+    "to": 1,
+    "toSeat": 2,
+    "before": 8.6,
+    "after": 7.7
+   },
+   {
+    "y": 26,
+    "kind": "hire",
+    "id": 976,
+    "level": 5,
+    "seat": 1
+   },
+   {
+    "y": 27,
+    "kind": "promote",
+    "id": 930,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 18,
+    "before": 10,
+    "after": 7.8
+   },
+   {
+    "y": 27,
+    "kind": "promote",
+    "id": 920,
+    "from": 5,
+    "fromSeat": 74,
+    "to": 4,
+    "toSeat": 29,
+    "before": 9.7,
+    "after": 1.2
+   },
+   {
+    "y": 28,
+    "kind": "fire",
+    "id": 920,
+    "level": 4,
+    "seat": 29
+   },
+   {
+    "y": 28,
+    "kind": "promote",
+    "id": 976,
+    "from": 5,
+    "fromSeat": 1,
+    "to": 4,
+    "toSeat": 29,
+    "before": 7.5,
+    "after": 7.9
+   },
+   {
+    "y": 29,
+    "kind": "retire",
+    "id": 809,
+    "level": 1,
+    "seat": 2
+   },
+   {
+    "y": 29,
+    "kind": "hire",
+    "id": 1014,
+    "level": 5,
+    "seat": 23
+   },
+   {
+    "y": 31,
+    "kind": "promote",
+    "id": 976,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 6,
+    "before": 7.9,
+    "after": 7.5
+   },
+   {
+    "y": 31,
+    "kind": "promote",
+    "id": 1014,
+    "from": 5,
+    "fromSeat": 23,
+    "to": 4,
+    "toSeat": 29,
+    "before": 6.2,
+    "after": 6.3
+   }
+  ]
+ },
+ "tryout": {
+  "age": 60,
+  "my": 6.9,
+  "end": "retire",
+  "year": 41,
+  "bosses": [
+   {
+    "id": 665,
+    "score": 10,
+    "from": 0,
+    "to": 2,
+    "left": "promote",
+    "next": 9.8
+   },
+   {
+    "id": 760,
+    "score": 8.6,
+    "from": 2,
+    "to": 12,
+    "left": "retire"
+   },
+   {
+    "id": 900,
+    "score": 8,
+    "from": 12,
+    "to": 40,
+    "left": "retire"
+   },
+   {
+    "id": 1045,
+    "score": 8.8,
+    "from": 40,
+    "to": 41,
+    "left": "pip"
+   }
+  ],
+  "eff": 74,
+  "floor": {
+   "0": {
+    "good": 11,
+    "mid": 15,
+    "poor": 15,
+    "mean": 6.9,
+    "eff": 71.6
+   },
+   "5": {
+    "good": 12,
+    "mid": 17,
+    "poor": 12,
+    "mean": 7.1,
+    "eff": 71.7
+   },
+   "10": {
+    "good": 16,
+    "mid": 14,
+    "poor": 11,
+    "mean": 7.4,
+    "eff": 72.4
+   },
+   "20": {
+    "good": 17,
+    "mid": 19,
+    "poor": 5,
+    "mean": 7.9,
+    "eff": 76
+   },
+   "30": {
+    "good": 13,
+    "mid": 18,
+    "poor": 10,
+    "mean": 7.2,
+    "eff": 76.9
+   },
+   "40": {
+    "good": 14,
+    "mid": 20,
+    "poor": 7,
+    "mean": 7.4,
+    "eff": 74.3
+   }
+  },
+  "log": [
+   {
+    "y": 2,
+    "kind": "promote",
+    "id": 665,
+    "from": 4,
+    "fromSeat": 29,
+    "to": 3,
+    "toSeat": 18,
+    "before": 10,
+    "after": 9.8
+   },
+   {
+    "y": 2,
+    "kind": "promote",
+    "id": 760,
+    "from": 5,
+    "fromSeat": 5,
+    "to": 4,
+    "toSeat": 29,
+    "before": 4.2,
+    "after": 8.6
+   },
+   {
+    "y": 3,
+    "kind": "retire",
+    "id": 665,
+    "level": 3,
+    "seat": 18
+   },
+   {
+    "y": 9,
+    "kind": "hire",
+    "id": 900,
+    "level": 5,
+    "seat": 79
+   },
+   {
+    "y": 12,
+    "kind": "retire",
+    "id": 760,
+    "level": 4,
+    "seat": 29
+   },
+   {
+    "y": 12,
+    "kind": "promote",
+    "id": 900,
+    "from": 5,
+    "fromSeat": 79,
+    "to": 4,
+    "toSeat": 29,
+    "before": 8.7,
+    "after": 8
+   },
+   {
+    "y": 36,
+    "kind": "hire",
+    "id": 1045,
+    "level": 5,
+    "seat": 46
+   },
+   {
+    "y": 40,
+    "kind": "retire",
+    "id": 900,
+    "level": 4,
+    "seat": 29
+   },
+   {
+    "y": 40,
+    "kind": "promote",
+    "id": 1045,
+    "from": 5,
+    "fromSeat": 46,
+    "to": 4,
+    "toSeat": 29,
+    "before": 7.4,
+    "after": 8.8
+   }
+  ]
+ }
+}
