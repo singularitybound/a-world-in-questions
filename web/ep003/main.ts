@@ -94,7 +94,7 @@ $('seed').addEventListener('click', () => { st.seed = 1 + Math.floor(Math.random
 
 const SITE = {
   videoTitle: 'A 500-Year-Old Rule for Sharing Anything',
-  videoUrl: '',
+  videoUrl: 'https://youtu.be/frhR40oIbbE',
   codeUrl: 'https://github.com/singularitybound/a-world-in-questions',
 };
 $('video-title').textContent = SITE.videoTitle;
