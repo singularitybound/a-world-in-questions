@@ -79,7 +79,7 @@ stage.addEventListener('pointerdown', (e) => { if (e.pointerType === 'touch') re
 stage.addEventListener('pointermove', (e) => { if (!drag) return; yaw = Math.max(-40, Math.min(40, yaw - (e.clientX - drag[0]) * .15)); pitch = Math.max(2, Math.min(35, pitch + (e.clientY - drag[1]) * .12)); drag = [e.clientX, e.clientY]; });
 addEventListener('resize', () => { dist = distFor(st.shape); });
 const SITE = {
-  videoUrl: '',
+  videoUrl: 'https://youtu.be/kn7ZWMKSZdQ',
   codeUrl: 'https://github.com/singularitybound/a-world-in-questions',
 };
 if (SITE.videoUrl) ($<HTMLAnchorElement>('video-link').href = SITE.videoUrl), ($('video-link-wrap').hidden = false);
